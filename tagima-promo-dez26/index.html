@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pedido Promoção TAGIMA — Bella Rep</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--red:#d71920;--red-d:#a80f15;--ink:#1c1c1e;--mut:#6b6b70;--line:#e4e4e7;--bg:#f4f4f6;--ok:#14803c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);-webkit-text-size-adjust:100%}
+button{font:inherit;cursor:pointer}
+/* ===== cabeçalho fixo que encolhe ===== */
+#hdr{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+#brand{display:flex;align-items:center;gap:12px;padding:16px 14px 12px;max-width:1200px;margin:0 auto;transition:padding .2s}
+#brand h1{margin:0;font-size:24px;line-height:1.1;letter-spacing:.5px;transition:font-size .2s}
+#brand h1 b{color:var(--red);background:#fff;padding:0 7px;border-radius:5px;margin-right:6px}
+#brand p{margin:3px 0 0;font-size:13px;color:#c9c9ce;max-height:40px;overflow:hidden;transition:max-height .2s,opacity .2s,margin .2s}
+#hdr.small #brand{padding:7px 14px 5px}
+#hdr.small #brand h1{font-size:16px}
+#hdr.small #brand p{max-height:0;opacity:0;margin:0}
+#bar{background:var(--red);display:flex;align-items:center;gap:10px;padding:8px 14px;justify-content:space-between}
+#bar .sum{display:flex;gap:16px;align-items:baseline;font-size:13px;line-height:1.2}
+#bar .sum strong{display:block;font-size:17px;white-space:nowrap}
+#bar .sum span small{display:block;opacity:.85;font-size:11px;text-transform:uppercase;letter-spacing:.4px}
+#btnFinal{background:#fff;color:var(--red-d);border:0;border-radius:8px;padding:10px 14px;font-weight:700;font-size:14px;white-space:nowrap}
+#btnFinal:disabled{opacity:.55}
+.wrap{max-width:1200px;margin:0 auto;padding:0 12px}
+/* ===== categorias (quebram em linhas) ===== */
+#cats{display:flex;flex-wrap:wrap;gap:8px;padding:14px 0 6px}
+#cats button{border:1.5px solid var(--ink);background:#fff;color:var(--ink);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px}
+#cats button:hover,#cats button.on{background:var(--ink);color:#fff}
+#cats button i{font-style:normal;opacity:.6;font-weight:500;margin-left:4px}
+#search{width:100%;margin:8px 0 4px;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;background:#fff}
+.promo{background:#fff;border-left:5px solid var(--red);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:14px;color:#333}
+section.cat{scroll-margin-top:110px}
+section.cat h2{margin:26px 0 12px;font-size:20px;border-bottom:3px solid var(--red);display:inline-block;padding-bottom:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.card{background:#fff;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line);position:relative}
+.card.has{border-color:var(--red);box-shadow:0 0 0 2px rgba(215,25,32,.18)}
+.ph{aspect-ratio:1/1;background:#fff;display:flex;align-items:center;justify-content:center;cursor:zoom-in;border-bottom:1px solid var(--line)}
+.ph img{max-width:100%;max-height:100%;object-fit:contain}
+.badge{position:absolute;top:8px;left:8px;background:var(--red);color:#fff;font-weight:700;font-size:12px;padding:3px 8px;border-radius:6px}
+.info{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cod{font-size:12px;color:var(--mut)}
+.nm{font-size:13.5px;line-height:1.3;font-weight:600;flex:1}
+.pr{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.pr s{color:var(--mut);font-size:13px}
+.pr b{font-size:19px;color:var(--red-d)}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:40px;height:40px;border-radius:8px;border:1.5px solid var(--ink);background:#fff;font-size:20px;font-weight:700;line-height:1}
+.qty button.plus{background:var(--ink);color:#fff}
+.qty input{flex:1;min-width:0;height:40px;text-align:center;border:1.5px solid var(--line);border-radius:8px;font-size:16px;font-weight:700}
+.line-total{font-size:12px;color:var(--ok);font-weight:600;min-height:16px}
+footer.note{max-width:1200px;margin:30px auto 90px;padding:0 14px;font-size:12px;color:var(--mut)}
+/* ===== telas sobrepostas ===== */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:100;display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:16px}
+.ov.show{display:flex}
+.panel{background:#fff;border-radius:14px;width:100%;max-width:640px;padding:18px;margin:auto 0}
+.panel h3{margin:0 0 4px;font-size:20px}
+.sub{color:var(--mut);font-size:13px;margin:0 0 12px}
+.ritems{border:1px solid var(--line);border-radius:10px;max-height:240px;overflow:auto;margin-bottom:12px}
+.ritem{display:flex;gap:10px;align-items:center;padding:8px 10px;border-bottom:1px solid var(--line);font-size:13px}
+.ritem:last-child{border:0}
+.ritem img{width:44px;height:44px;object-fit:contain;border:1px solid var(--line);border-radius:6px;background:#fff}
+.ritem .t{flex:1;line-height:1.25}
+.ritem .t small{color:var(--mut);display:block}
+.ritem .v{text-align:right;white-space:nowrap}
+.ritem .rm{border:0;background:none;color:var(--red);font-size:20px;padding:4px 8px}
+.tot{display:flex;justify-content:space-between;font-size:18px;font-weight:700;padding:6px 2px 12px}
+label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+label em{color:var(--red);font-style:normal}
+.f{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:9px;font-size:16px;background:#fff}
+.f:focus{outline:none;border-color:var(--ink)}
+.f.err{border-color:var(--red);background:#fff5f5}
+.errmsg{color:var(--red);font-size:12px;min-height:14px;margin-top:3px}
+.hint{font-size:12px;color:var(--mut);margin-top:3px}
+.row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.btn{flex:1;min-width:160px;border:0;border-radius:10px;padding:14px;font-weight:700;font-size:15px}
+.b-red{background:var(--red);color:#fff}
+.b-grn{background:#1faa54;color:#fff}
+.b-gry{background:#e9e9ec;color:var(--ink)}
+.btn:disabled{opacity:.6}
+.done{text-align:center}
+.done .ck{width:64px;height:64px;border-radius:50%;background:var(--ok);color:#fff;font-size:36px;line-height:64px;margin:6px auto 10px}
+.steps{text-align:left;background:var(--bg);border-radius:10px;padding:12px 14px 12px 32px;font-size:14px;margin:12px 0;line-height:1.5}
+#lb img{max-width:96vw;max-height:88vh;background:#fff;border-radius:8px}
+#lb{align-items:center;cursor:zoom-out}
+@media(max-width:520px){.grid{grid-template-columns:repeat(2,1fr);gap:8px}.info{padding:8px}.nm{font-size:12.5px}.pr b{font-size:17px}#bar .sum{gap:10px}#bar .sum strong{font-size:14px}#btnFinal{padding:10px 10px;font-size:13px;white-space:normal;line-height:1.15;max-width:110px}}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <div id="brand"><div><h1><b>TAGIMA</b>Pedido Promoção</h1><p>Representante: BELLA REP · preços promocionais com desconto sobre a tabela</p></div></div>
+  <div id="bar">
+    <div class="sum"><span><small>Itens</small><strong id="sItens">0</strong></span><span><small>Peças</small><strong id="sPecas">0</strong></span><span><small>Valor</small><strong id="sValor">R$ 0,00</strong></span></div>
+    <button id="btnFinal" disabled>Ver pedido / Finalizar</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav id="cats" aria-label="Categorias"></nav>
+  <input id="search" type="search" placeholder="Buscar por código ou nome do produto…" aria-label="Buscar">
+  <div class="promo"><b>Como funciona:</b> escolha as quantidades, toque em <b>Ver pedido / Finalizar</b>, preencha os dados e envie o PDF do pedido para a Bella Rep pelo WhatsApp.</div>
+  <div id="list"></div>
+</main>
+<footer class="note">Preços de tabela riscados; valor final já com o desconto da promoção. Fotos ilustrativas. Sujeito à confirmação de estoque pelo representante.</footer>
+
+<!-- Resumo + finalizar -->
+<div class="ov" id="ovOrder"><div class="panel">
+  <h3>Seu pedido</h3><p class="sub">Confira os itens e preencha os dados para gerar o PDF.</p>
+  <div class="ritems" id="rItems"></div>
+  <div class="tot"><span>Total do pedido</span><span id="rTotal"></span></div>
+  <form id="frm" novalidate>
+    <label for="fEmp">Nome da empresa <em>*</em></label>
+    <input class="f" id="fEmp" autocomplete="organization"><div class="errmsg" id="eEmp"></div>
+    <label for="fCnpj">CNPJ</label>
+    <input class="f" id="fCnpj" inputmode="numeric" placeholder="00.000.000/0000-00" maxlength="18"><div class="errmsg" id="eCnpj"></div>
+    <label for="fTr">Transportadora <em>*</em></label>
+    <input class="f" id="fTr"><div class="errmsg" id="eTr"></div>
+    <label for="fPz">Prazo (definido pelo representante)</label>
+    <input class="f" id="fPz" placeholder="Preenchido pelo representante">
+    <label for="fObs">Observações</label>
+    <textarea class="f" id="fObs" rows="2"></textarea>
+    <div class="row"><button type="button" class="btn b-gry" id="bVoltar">Voltar e editar</button><button type="submit" class="btn b-red" id="bGerar">Finalizar pedido</button></div>
+  </form>
+</div></div>
+
+<!-- Tela final -->
+<div class="ov" id="ovDone"><div class="panel done">
+  <div class="ck">✓</div>
+  <h3>Pedido finalizado!</h3>
+  <p class="sub" id="dNum"></p>
+  <div class="steps"><b>Para concluir, envie o PDF pelo WhatsApp:</b>
+    <ol style="margin:6px 0 0;padding-left:18px"><li>Baixe o PDF do pedido (botão vermelho abaixo).</li><li>Abra a conversa com a Bella Rep (botão verde).</li><li>Anexe o PDF (📎 → Documento) e envie.</li></ol></div>
+  <div class="row" style="flex-direction:column">
+    <button class="btn b-red" id="bPdf">Baixar cópia do pedido em PDF</button>
+    <button class="btn b-grn" id="bWa">Abrir WhatsApp da Bella Rep</button>
+    <button class="btn b-gry" id="bShare" style="display:none">Compartilhar o PDF (escolher contato)</button>
+    <button class="btn b-gry" id="bNovo">Fazer novo pedido</button>
+  </div>
+</div></div>
+
+<div class="ov" id="lb"><img id="lbImg" alt=""></div>
+
+<script src="jspdf.umd.min.js"></script>
+<script src="data.js"></script>
+<script>
+/* ===== CONFIGURAÇÃO ===== */
+const CFG={ whats:'5531973103338', marca:'TAGIMA', titulo:'PEDIDO PROMOÇÃO', rep:'BELLA REP', storeKey:'bellarep_tagima_promo_dez26' };
+
+const $=s=>document.querySelector(s);
+const brl=n=>'R$ '+n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const ORDER=['Guitarras','Baixos','Violões','Semi-acústicas','Ukulele','Bateria','Caixas','Acessórios'];
+const cart={}; // cod -> qtd
+try{Object.assign(cart,JSON.parse(localStorage.getItem(CFG.storeKey)||'{}'))}catch(e){}
+const byCod={}; ITEMS.forEach(i=>byCod[i.c]=i);
+Object.keys(cart).forEach(k=>{if(!byCod[k]||!(cart[k]>0))delete cart[k]});
+const save=()=>{try{localStorage.setItem(CFG.storeKey,JSON.stringify(cart))}catch(e){}};
+
+/* ===== render ===== */
+const cats=ORDER.filter(c=>ITEMS.some(i=>i.g===c));
+$('#cats').innerHTML=cats.map(c=>`<button data-c="${c}">${c}<i>${ITEMS.filter(i=>i.g===c).length}</i></button>`).join('');
+$('#list').innerHTML=cats.map(c=>`<section class="cat" id="cat-${c}" data-c="${c}"><h2>${c}</h2><div class="grid">`+
+ ITEMS.filter(i=>i.g===c).map(i=>`
+ <article class="card" data-c="${i.c}" data-s="${(i.c+' '+i.n).toLowerCase()}">
+  <span class="badge">-${String(i.d).replace('.',',')}%</span>
+  <div class="ph" data-img="img/${i.c}.jpg"><img loading="lazy" src="img/${i.c}.jpg" alt="${i.n.replace(/"/g,'')}"></div>
+  <div class="info"><span class="cod">Cód. ${i.c}</span><div class="nm">${i.n}</div>
+   <div class="pr"><s>${brl(i.t)}</s><b>${brl(i.p)}</b></div>
+   <div class="qty"><button data-a="-" aria-label="Menos">−</button><input type="number" min="0" inputmode="numeric" value="0" aria-label="Quantidade"><button class="plus" data-a="+" aria-label="Mais">+</button></div>
+   <div class="line-total"></div></div></article>`).join('')+`</div></section>`).join('');
+
+function setQ(c,q){q=Math.max(0,Math.min(9999,parseInt(q)||0)); if(q)cart[c]=q; else delete cart[c]; save(); paint(c); totals()}
+function paint(c){const el=document.querySelector(`.card[data-c="${c}"]`); if(!el)return; const q=cart[c]||0; el.querySelector('input').value=q; el.classList.toggle('has',q>0); el.querySelector('.line-total').textContent=q?`${q} × ${brl(byCod[c].p)} = ${brl(q*byCod[c].p)}`:''}
+function totals(){let it=0,pc=0,v=0;for(const c in cart){it++;pc+=cart[c];v+=cart[c]*byCod[c].p} $('#sItens').textContent=it;$('#sPecas').textContent=pc;$('#sValor').textContent=brl(v);$('#btnFinal').disabled=!it;return{it,pc,v}}
+ITEMS.forEach(i=>paint(i.c)); totals();
+
+$('#list').addEventListener('click',e=>{
+ const card=e.target.closest('.card'); if(!card)return; const c=card.dataset.c;
+ const a=e.target.closest('button[data-a]'); if(a){setQ(c,(cart[c]||0)+(a.dataset.a==='+'?1:-1));return}
+ const ph=e.target.closest('.ph'); if(ph){$('#lbImg').src=ph.dataset.img;$('#lb').classList.add('show')}
+});
+$('#list').addEventListener('change',e=>{if(e.target.matches('.qty input'))setQ(e.target.closest('.card').dataset.c,e.target.value)});
+$('#lb').onclick=()=>$('#lb').classList.remove('show');
+
+$('#cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ $('#search').value='';filter();document.getElementById('cat-'+b.dataset.c).scrollIntoView({behavior:'smooth',block:'start'})});
+function filter(){const q=$('#search').value.trim().toLowerCase();
+ document.querySelectorAll('.card').forEach(el=>el.style.display=(!q||el.dataset.s.includes(q))?'':'none');
+ document.querySelectorAll('section.cat').forEach(s=>s.style.display=[...s.querySelectorAll('.card')].some(x=>x.style.display!=='none')?'':'none')}
+$('#search').addEventListener('input',filter);
+
+/* cabeçalho encolhe ao rolar */
+const hdr=$('#hdr');
+function onScroll(){const s=window.scrollY>60; if(s!==hdr.classList.contains('small'))hdr.classList.toggle('small',s)}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+document.querySelectorAll('section.cat').forEach(s=>s.style.scrollMarginTop='110px');
+
+/* ===== finalizar ===== */
+const fCnpj=$('#fCnpj');
+fCnpj.addEventListener('input',()=>{let d=fCnpj.value.replace(/\D/g,'').slice(0,14),o='';
+ for(let i=0;i<d.length;i++){o+=d[i]; if(i===1||i===4)o+='.'; if(i===7)o+='/'; if(i===11)o+='-'}
+ fCnpj.value=o});
+function cnpjOk(v){const d=v.replace(/\D/g,'');if(d.length!==14||/^(\d)\1+$/.test(d))return false;
+ const calc=n=>{let s=0,p=n-7;for(let i=0;i<n;i++){s+=d[i]*p--;if(p<2)p=9}const r=s%11;return r<2?0:11-r};
+ return calc(12)==d[12]&&calc(13)==d[13]}
+function renderResumo(){const rows=Object.keys(cart).map(c=>{const i=byCod[c],q=cart[c];return `<div class="ritem"><img src="img/${c}.jpg" alt=""><div class="t">${i.n}<small>Cód. ${c} · ${q} × ${brl(i.p)}</small></div><div class="v"><b>${brl(q*i.p)}</b></div><button class="rm" data-rm="${c}" aria-label="Remover">×</button></div>`}).join('');
+ $('#rItems').innerHTML=rows; $('#rTotal').textContent=$('#sValor').textContent}
+$('#rItems').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(!b)return;setQ(b.dataset.rm,0);if(!Object.keys(cart).length){$('#ovOrder').classList.remove('show')}else renderResumo()});
+$('#btnFinal').onclick=()=>{renderResumo();$('#ovOrder').classList.add('show')};
+$('#bVoltar').onclick=()=>$('#ovOrder').classList.remove('show');
+
+let lastPdf=null;
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function thumb(c){return new Promise(res=>{const im=new Image();im.onload=()=>{const S=240,cv=document.createElement('canvas');cv.width=cv.height=S;const x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,S,S);const k=Math.min(S/im.width,S/im.height),w=im.width*k,h=im.height*k;x.drawImage(im,(S-w)/2,(S-h)/2,w,h);res(cv.toDataURL('image/jpeg',.82))};im.onerror=()=>res(null);im.src='img/'+c+'.jpg'})}
+
+async function buildPdf(d){
+ const {jsPDF}=window.jspdf, doc=new jsPDF({unit:'mm',format:'a4'});
+ const W=210,M=10,cols=[16,14,53,11,23,15,26,32]; // soma 190
+ const heads=['Foto','Código','Produto','Qtd','R$ tabela','Desc. %','R$ unit. c/ desc.','R$ total'];
+ const x0=[];let ax=M;cols.forEach(w=>{x0.push(ax);ax+=w});
+ const head=()=>{doc.setFillColor(215,25,32);doc.rect(0,0,W,22,'F');doc.setTextColor(255);doc.setFont('helvetica','bold');doc.setFontSize(16);doc.text(`${CFG.titulo} ${CFG.marca}`,M,10);doc.setFontSize(9);doc.setFont('helvetica','normal');doc.text(`Representante: ${CFG.rep}   |   Pedido ${d.num}   |   ${d.data}`,M,17)};
+ head();let y=28;doc.setTextColor(0);
+ doc.setFontSize(10);doc.setFont('helvetica','bold');doc.text('Dados do cliente',M,y);y+=5;doc.setFont('helvetica','normal');doc.setFontSize(9.5);
+ const kv=[['Empresa',d.emp],['CNPJ',d.cnpj||'-'],['Transportadora',d.tr],['Prazo',d.pz||'A definir pelo representante']];
+ if(d.obs)kv.push(['Observações',d.obs]);
+ kv.forEach(([k,v])=>{const l=doc.splitTextToSize(String(v),150);doc.setFont('helvetica','bold');doc.text(k+':',M,y);doc.setFont('helvetica','normal');doc.text(l,M+32,y);y+=5*l.length});
+ y+=3;
+ const th=()=>{doc.setFillColor(28,28,30);doc.rect(M,y,190,7,'F');doc.setTextColor(255);doc.setFont('helvetica','bold');doc.setFontSize(7.5);heads.forEach((h,i)=>{const al=i>=3?'right':'left';doc.text(h,al==='right'?x0[i]+cols[i]-1.5:x0[i]+1.5,y+4.7,{align:al})});y+=7;doc.setTextColor(0)};
+ th();const RH=17;let tot=0,pcs=0;
+ for(const it of d.itens){
+  if(y+RH>285){doc.addPage();head();y=28;th()}
+  const p=byCod[it.c],q=it.q,lt=q*p.p;tot+=lt;pcs+=q;
+  doc.setDrawColor(220);doc.line(M,y+RH,M+190,y+RH);
+  if(it.img)doc.addImage(it.img,'JPEG',x0[0]+1,y+1,15,15);
+  doc.setFont('helvetica','normal');doc.setFontSize(8);
+  doc.text(String(p.c),x0[1]+1.5,y+RH/2+1);
+  const nm=doc.splitTextToSize(p.n,cols[2]-3).slice(0,4);doc.setFontSize(7.2);doc.text(nm,x0[2]+1.5,y+(RH-nm.length*3)/2+2.4);
+  doc.setFontSize(8.5);doc.setFont('helvetica','bold');doc.text(String(q),x0[3]+cols[3]-1.5,y+RH/2+1,{align:'right'});
+  doc.setFont('helvetica','normal');doc.text(brl(p.t),x0[4]+cols[4]-1.5,y+RH/2+1,{align:'right'});
+  doc.text(String(p.d).replace('.',',')+'%',x0[5]+cols[5]-1.5,y+RH/2+1,{align:'right'});
+  doc.text(brl(p.p),x0[6]+cols[6]-1.5,y+RH/2+1,{align:'right'});
+  doc.setFont('helvetica','bold');doc.text(brl(lt),x0[7]+cols[7]-1.5,y+RH/2+1,{align:'right'});
+  y+=RH}
+ if(y+22>285){doc.addPage();head();y=28}
+ y+=4;doc.setFillColor(244,244,246);doc.rect(M,y,190,14,'F');doc.setFontSize(10);doc.setFont('helvetica','normal');doc.text(`${d.itens.length} itens  |  ${pcs} peças`,M+3,y+8.5);
+ doc.setFont('helvetica','bold');doc.setFontSize(13);doc.text('TOTAL: '+brl(tot),M+187,y+9,{align:'right'});
+ y+=19;doc.setFontSize(7.5);doc.setFont('helvetica','normal');doc.setTextColor(110);
+ doc.text('Pedido sujeito à confirmação de estoque e condições pelo representante. Valores já com desconto promocional sobre a tabela.',M,y);
+ const n=doc.getNumberOfPages();for(let i=1;i<=n;i++){doc.setPage(i);doc.setFontSize(7.5);doc.text(`Página ${i}/${n}`,W-M,292,{align:'right'})}
+ return doc.output('blob')}
+
+function setErr(id,msg){const el=$('#'+id);el.textContent=msg||'';const inp={eEmp:'#fEmp',eTr:'#fTr',eCnpj:'#fCnpj'}[id];$(inp).classList.toggle('err',!!msg);return !msg}
+$('#frm').addEventListener('submit',async ev=>{ev.preventDefault();
+ const emp=$('#fEmp').value.trim(),tr=$('#fTr').value.trim(),cnpj=$('#fCnpj').value.trim();
+ let ok=true;
+ ok=setErr('eEmp',emp?'':'Informe o nome da empresa.')&&ok;
+ ok=setErr('eTr',tr?'':'Informe a transportadora.')&&ok;
+ ok=setErr('eCnpj',(!cnpj||cnpjOk(cnpj))?'':'CNPJ inválido. Confira os 14 números.')&&ok;
+ if(!ok){const f=document.querySelector('.f.err');f&&f.focus();return}
+ const btn=$('#bGerar');btn.disabled=true;btn.textContent='Gerando PDF…';
+ try{
+  const now=new Date(),p=n=>String(n).padStart(2,'0');
+  const num=`TAG-${String(now.getFullYear()).slice(2)}${p(now.getMonth()+1)}${p(now.getDate())}-${p(now.getHours())}${p(now.getMinutes())}`;
+  const codes=Object.keys(cart);const imgs=await Promise.all(codes.map(thumb));
+  const d={num,data:`${p(now.getDate())}/${p(now.getMonth()+1)}/${now.getFullYear()} ${p(now.getHours())}:${p(now.getMinutes())}`,emp,cnpj,tr,pz:$('#fPz').value.trim(),obs:$('#fObs').value.trim(),itens:codes.map((c,i)=>({c,q:cart[c],img:imgs[i]}))};
+  const blob=await buildPdf(d);
+  const safe=emp.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'_').replace(/^_|_$/g,'').slice(0,30);
+  lastPdf={blob,name:`Pedido_Promocao_TAGIMA_${safe}_${num}.pdf`};
+  $('#dNum').textContent=`Pedido ${num} · ${d.itens.length} itens · ${$('#sValor').textContent}`;
+  $('#ovOrder').classList.remove('show');$('#ovDone').classList.add('show');
+  $('#bShare').style.display=(navigator.canShare&&navigator.canShare({files:[new File([blob],lastPdf.name,{type:'application/pdf'})]}))?'':'none';
+  save();
+ }catch(e){console.error(e);alert('Não foi possível gerar o PDF. Tente novamente.')}
+ btn.disabled=false;btn.textContent='Finalizar pedido'});
+
+function download(){if(!lastPdf)return;const a=document.createElement('a');a.href=URL.createObjectURL(lastPdf.blob);a.download=lastPdf.name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)}
+$('#bPdf').onclick=download;
+$('#bWa').onclick=()=>{ /* abre a conversa SEM texto: o pedido segue só como PDF anexado */ window.open('https://wa.me/'+CFG.whats,'_blank','noopener')};
+$('#bShare').onclick=async()=>{try{await navigator.share({files:[new File([lastPdf.blob],lastPdf.name,{type:'application/pdf'})]})}catch(e){}};
+$('#bNovo').onclick=()=>{for(const k in cart)delete cart[k];save();ITEMS.forEach(i=>paint(i.c));totals();['#fObs','#fPz'].forEach(s=>$(s).value='');$('#ovDone').classList.remove('show');scrollTo(0,0)};
+</script>
+</body>
+</html>
