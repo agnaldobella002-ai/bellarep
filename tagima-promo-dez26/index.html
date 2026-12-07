@@ -176,8 +176,9 @@ const save=()=>{try{localStorage.setItem(CFG.storeKey,JSON.stringify(cart))}catc
 /* ===== render ===== */
 const cats=ORDER.filter(c=>ITEMS.some(i=>i.g===c));
 $('#cats').innerHTML=cats.map(c=>`<button data-c="${c}">${c}<i>${ITEMS.filter(i=>i.g===c).length}</i></button>`).join('');
+const norm=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]+/gi,' ').replace(/\s+/g,' ').toLowerCase().trim();
 const cardHtml=i=>`
- <article class="card" data-c="${i.c}" data-s="${(i.c+' '+i.n+' '+i.s).toLowerCase()}">
+ <article class="card" data-c="${i.c}" data-s="${norm(i.c+' '+i.n+' '+i.s+' '+i.g)}">
   <span class="badge">-${String(i.d).replace('.',',')}%</span>
   <div class="ph" data-img="img/${i.c}.jpg"><img loading="lazy" width="900" height="900" src="img/${i.c}.jpg" alt="${i.n.replace(/"/g,'')}"></div>
   <div class="info"><span class="cod">Cód. ${i.c}</span><div class="nm">${i.n}</div>
@@ -204,8 +205,8 @@ $('#lb').onclick=()=>$('#lb').classList.remove('show');
 
 $('#cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  $('#search').value='';filter();document.getElementById('cat-'+b.dataset.c).scrollIntoView({behavior:'smooth',block:'start'})});
-function filter(){const q=$('#search').value.trim().toLowerCase();
- document.querySelectorAll('.card').forEach(el=>el.style.display=(!q||el.dataset.s.includes(q))?'':'none');
+function filter(){const qs=norm($('#search').value).split(' ').filter(Boolean);
+ document.querySelectorAll('.card').forEach(el=>el.style.display=qs.every(w=>el.dataset.s.includes(w))?'':'none');
  document.querySelectorAll('.sg').forEach(g=>g.style.display=[...g.querySelectorAll('.card')].some(x=>x.style.display!=='none')?'':'none');
  document.querySelectorAll('section.cat').forEach(s=>s.style.display=[...s.querySelectorAll('.card')].some(x=>x.style.display!=='none')?'':'none')}
 $('#search').addEventListener('input',filter);
