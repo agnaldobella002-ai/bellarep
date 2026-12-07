@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pedido Promoção TAGIMA — Bella Rep</title>
-<link rel="icon" href="data:,">
+<link rel="icon" href="logos/bella.png">
 <style>
 :root{--red:#d71920;--red-d:#a80f15;--ink:#1c1c1e;--mut:#6b6b70;--line:#e4e4e7;--bg:#f4f4f6;--ok:#14803c}
 *{box-sizing:border-box}
@@ -13,13 +13,20 @@ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-s
 button{font:inherit;cursor:pointer}
 /* ===== cabeçalho fixo que encolhe ===== */
 #hdr{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--ink);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.25)}
-#brand{display:flex;align-items:center;gap:12px;padding:16px 14px 12px;max-width:1200px;margin:0 auto;transition:padding .2s}
-#brand h1{margin:0;font-size:24px;line-height:1.1;letter-spacing:.5px;transition:font-size .2s}
-#brand h1 b{color:var(--red);background:#fff;padding:0 7px;border-radius:5px;margin-right:6px}
-#brand p{margin:3px 0 0;font-size:13px;color:#c9c9ce;max-height:40px;overflow:hidden;transition:max-height .2s,opacity .2s,margin .2s}
-#hdr.small #brand{padding:7px 14px 5px}
+#brand{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;padding:10px 14px 8px;max-width:1200px;margin:0 auto;transition:padding .2s}
+#brand .bella{width:54px;height:54px;border-radius:8px;transition:width .2s,height .2s}
+#brand .ttl{flex:1;min-width:0}
+#brand h1{margin:0;font-size:22px;line-height:1.1;letter-spacing:.3px;transition:font-size .2s}
+#brand p{margin:3px 0 0;font-size:12.5px;line-height:1.3;color:#d6d6da;max-height:60px;overflow:hidden;transition:max-height .2s,opacity .2s,margin .2s}
+#brand p a{color:#ffd37a;font-weight:700;text-decoration:underline}
+.marcas{display:flex;align-items:center;justify-content:space-around;gap:14px;background:#fff;border-radius:8px;padding:6px 14px;width:100%;max-height:46px;overflow:hidden;transition:max-height .2s,padding .2s,opacity .2s}
+.marcas img{height:26px;width:auto;max-width:30%;object-fit:contain}
+#hdr.small #brand{padding:5px 14px 4px;flex-wrap:nowrap}
+#hdr.small #brand .bella{width:30px;height:30px}
 #hdr.small #brand h1{font-size:16px}
 #hdr.small #brand p{max-height:0;opacity:0;margin:0}
+#hdr.small .marcas{max-height:0;padding-top:0;padding-bottom:0;opacity:0;width:0;gap:0;margin:0;border:0;flex:0}
+@media(min-width:820px){.marcas{width:auto;gap:22px;margin-left:auto}.marcas img{height:34px}}
 #bar{background:var(--red);display:flex;align-items:center;gap:10px;padding:8px 14px;justify-content:space-between}
 #bar .sum{display:flex;gap:16px;align-items:baseline;font-size:13px;line-height:1.2}
 #bar .sum strong{display:block;font-size:17px;white-space:nowrap}
@@ -94,7 +101,12 @@ label em{color:var(--red);font-style:normal}
 <body>
 <div id="spacer"></div>
 <header id="hdr">
-  <div id="brand"><div><h1><b>TAGIMA</b>Pedido Promoção</h1><p>Representante: BELLA REP · preços promocionais com desconto sobre a tabela</p></div></div>
+  <div id="brand">
+    <img class="bella" src="logos/bella.png" alt="Bella Representações">
+    <div class="ttl"><h1>Pedido Promoção</h1>
+      <p>Aqui estão <b>somente os produtos em promoção</b>. Para ver toda a linha, acesse <a href="https://bellarep.com.br" target="_blank" rel="noopener">bellarep.com.br</a></p></div>
+    <div class="marcas"><img src="logos/tagima.png" alt="Tagima"><img src="logos/nagano.png" alt="Nagano"><img src="logos/naganotech.png" alt="Nagano Tech"></div>
+  </div>
   <div id="bar">
     <div class="sum"><span><small>Itens</small><strong id="sItens">0</strong></span><span><small>Peças</small><strong id="sPecas">0</strong></span><span><small>Valor</small><strong id="sValor">R$ 0,00</strong></span></div>
     <button id="btnFinal" disabled>Ver pedido / Finalizar</button>
@@ -104,10 +116,10 @@ label em{color:var(--red);font-style:normal}
 <main class="wrap">
   <nav id="cats" aria-label="Categorias"></nav>
   <input id="search" type="search" placeholder="Buscar por código ou nome do produto…" aria-label="Buscar">
-  <div class="promo"><b>Como funciona:</b> escolha as quantidades, toque em <b>Ver pedido / Finalizar</b>, preencha os dados e envie o PDF do pedido para a Bella Rep pelo WhatsApp.</div>
+  <div class="promo">Somente produtos em promoção. Para ver toda a linha: <a href="https://bellarep.com.br" target="_blank" rel="noopener"><b>bellarep.com.br</b></a>.<br><b>Como funciona:</b> escolha as quantidades, toque em <b>Ver pedido / Finalizar</b>, preencha os dados e envie o PDF do pedido para a Bella Rep pelo WhatsApp.</div>
   <div id="list"></div>
 </main>
-<footer class="note">Preços de tabela riscados; valor final já com o desconto da promoção. Fotos ilustrativas. Sujeito à confirmação de estoque pelo representante.</footer>
+<footer class="note">Linha completa em <a href="https://bellarep.com.br" target="_blank" rel="noopener">bellarep.com.br</a>. Preços de tabela riscados; valor final já com o desconto da promoção. Fotos ilustrativas. Sujeito à confirmação de estoque pelo representante.</footer>
 
 <!-- Resumo + finalizar -->
 <div class="ov" id="ovOrder"><div class="panel">
@@ -224,13 +236,20 @@ let lastPdf=null;
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 function thumb(c){return new Promise(res=>{const im=new Image();im.onload=()=>{const S=240,cv=document.createElement('canvas');cv.width=cv.height=S;const x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,S,S);const k=Math.min(S/im.width,S/im.height),w=im.width*k,h=im.height*k;x.drawImage(im,(S-w)/2,(S-h)/2,w,h);res(cv.toDataURL('image/jpeg',.82))};im.onerror=()=>res(null);im.src='img/'+c+'.jpg'})}
 
+function loadLogo(src,S){return new Promise(res=>{const im=new Image();im.onload=()=>{const k=Math.min(1,S/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=Math.round(im.width*k);cv.height=Math.round(im.height*k);const x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,cv.width,cv.height);x.drawImage(im,0,0,cv.width,cv.height);res({u:cv.toDataURL('image/jpeg',.9),r:im.width/im.height})};im.onerror=()=>res(null);im.src=src})}
 async function buildPdf(d){
  const {jsPDF}=window.jspdf, doc=new jsPDF({unit:'mm',format:'a4'});
  const W=210,M=10,cols=[16,14,53,11,23,15,26,32]; // soma 190
  const heads=['Foto','Código','Produto','Qtd','R$ tabela','Desc. %','R$ unit. c/ desc.','R$ total'];
  const x0=[];let ax=M;cols.forEach(w=>{x0.push(ax);ax+=w});
- const head=()=>{doc.setFillColor(215,25,32);doc.rect(0,0,W,22,'F');doc.setTextColor(255);doc.setFont('helvetica','bold');doc.setFontSize(16);doc.text(`${CFG.titulo} ${CFG.marca}`,M,10);doc.setFontSize(9);doc.setFont('helvetica','normal');doc.text(`Representante: ${CFG.rep}   |   Pedido ${d.num}   |   ${d.data}`,M,17)};
- head();let y=28;doc.setTextColor(0);
+ const L=d.logos||{};
+ const head=()=>{doc.setFillColor(0,0,0);doc.rect(0,0,W,24,'F');
+  if(L.bella)doc.addImage(L.bella,'JPEG',M,2,20,20);
+  doc.setTextColor(255);doc.setFont('helvetica','bold');doc.setFontSize(14);doc.text(`${CFG.titulo} ${CFG.marca}`,M+24,11);
+  doc.setFontSize(8.5);doc.setFont('helvetica','normal');doc.text(`${CFG.rep}  |  Pedido ${d.num}  |  ${d.data}`,M+24,18);
+  doc.setFillColor(255,255,255);doc.roundedRect(W-M-80,4,80,16,2,2,'F');
+  let lx=W-M-77;[['tagima',8],['nagano',6.2],['naganotech',5]].forEach(([k,h])=>{const m=L[k];if(!m)return;const w=h*m.r;doc.addImage(m.u,'JPEG',lx,12-h/2,w,h);lx+=w+4})};
+ head();let y=30;doc.setTextColor(0);
  doc.setFontSize(10);doc.setFont('helvetica','bold');doc.text('Dados do cliente',M,y);y+=5;doc.setFont('helvetica','normal');doc.setFontSize(9.5);
  const kv=[['Empresa',d.emp],['CNPJ',d.cnpj||'-'],['Transportadora',d.tr],['Prazo',d.pz||'A definir pelo representante']];
  if(d.obs)kv.push(['Observações',d.obs]);
@@ -239,7 +258,7 @@ async function buildPdf(d){
  const th=()=>{doc.setFillColor(28,28,30);doc.rect(M,y,190,7,'F');doc.setTextColor(255);doc.setFont('helvetica','bold');doc.setFontSize(7.5);heads.forEach((h,i)=>{const al=i>=3?'right':'left';doc.text(h,al==='right'?x0[i]+cols[i]-1.5:x0[i]+1.5,y+4.7,{align:al})});y+=7;doc.setTextColor(0)};
  th();const RH=17;let tot=0,pcs=0;
  for(const it of d.itens){
-  if(y+RH>285){doc.addPage();head();y=28;th()}
+  if(y+RH>285){doc.addPage();head();y=30;th()}
   const p=byCod[it.c],q=it.q,lt=q*p.p;tot+=lt;pcs+=q;
   doc.setDrawColor(220);doc.line(M,y+RH,M+190,y+RH);
   if(it.img)doc.addImage(it.img,'JPEG',x0[0]+1,y+1,15,15);
@@ -252,7 +271,7 @@ async function buildPdf(d){
   doc.text(brl(p.p),x0[6]+cols[6]-1.5,y+RH/2+1,{align:'right'});
   doc.setFont('helvetica','bold');doc.text(brl(lt),x0[7]+cols[7]-1.5,y+RH/2+1,{align:'right'});
   y+=RH}
- if(y+22>285){doc.addPage();head();y=28}
+ if(y+22>285){doc.addPage();head();y=30}
  y+=4;doc.setFillColor(244,244,246);doc.rect(M,y,190,14,'F');doc.setFontSize(10);doc.setFont('helvetica','normal');doc.text(`${d.itens.length} itens  |  ${pcs} peças`,M+3,y+8.5);
  doc.setFont('helvetica','bold');doc.setFontSize(13);doc.text('TOTAL: '+brl(tot),M+187,y+9,{align:'right'});
  y+=19;doc.setFontSize(7.5);doc.setFont('helvetica','normal');doc.setTextColor(110);
@@ -274,6 +293,8 @@ $('#frm').addEventListener('submit',async ev=>{ev.preventDefault();
   const num=`TAG-${String(now.getFullYear()).slice(2)}${p(now.getMonth()+1)}${p(now.getDate())}-${p(now.getHours())}${p(now.getMinutes())}`;
   const codes=ITEMS.map(i=>String(i.c)).filter(c=>cart[c]);const imgs=await Promise.all(codes.map(thumb));
   const d={num,data:`${p(now.getDate())}/${p(now.getMonth()+1)}/${now.getFullYear()} ${p(now.getHours())}:${p(now.getMinutes())}`,emp,cnpj,tr,pz:$('#fPz').value.trim(),obs:$('#fObs').value.trim(),itens:codes.map((c,i)=>({c,q:cart[c],img:imgs[i]}))};
+  const lg=await Promise.all(['bella','tagima','nagano','naganotech'].map(n=>loadLogo('logos/'+n+'.png',500)));
+  d.logos={bella:lg[0]&&lg[0].u,tagima:lg[1],nagano:lg[2],naganotech:lg[3]};
   const blob=await buildPdf(d);
   const safe=emp.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'_').replace(/^_|_$/g,'').slice(0,30);
   lastPdf={blob,name:`Pedido_Promocao_TAGIMA_${safe}_${num}.pdf`};
