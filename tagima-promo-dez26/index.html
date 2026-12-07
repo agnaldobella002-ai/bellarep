@@ -39,7 +39,8 @@ button{font:inherit;cursor:pointer}
 #cats button{border:1.5px solid var(--ink);background:#fff;color:var(--ink);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px}
 #cats button:hover,#cats button.on{background:var(--ink);color:#fff}
 #cats button i{font-style:normal;opacity:.6;font-weight:500;margin-left:4px}
-#search{width:100%;margin:8px 0 4px;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;background:#fff}
+#sbox{background:#2a2a2d;padding:6px 14px}
+#search{display:block;width:100%;max-width:1176px;margin:0 auto;padding:9px 14px;border:0;border-radius:8px;font-size:16px;background:#fff}
 .promo{background:#fff;border-left:5px solid var(--red);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:14px;color:#333}
 
 section.cat .sg h4{margin:18px 0 8px;font-size:14px;letter-spacing:.8px;color:#fff;background:var(--ink);display:inline-block;padding:4px 10px;border-radius:6px}
@@ -111,11 +112,11 @@ label em{color:var(--red);font-style:normal}
     <div class="sum"><span><small>Itens</small><strong id="sItens">0</strong></span><span><small>Peças</small><strong id="sPecas">0</strong></span><span><small>Valor</small><strong id="sValor">R$ 0,00</strong></span></div>
     <button id="btnFinal" disabled>Ver pedido / Finalizar</button>
   </div>
+  <div id="sbox"><input id="search" type="search" placeholder="Buscar por código ou nome do produto…" aria-label="Buscar"></div>
 </header>
 
 <main class="wrap">
   <nav id="cats" aria-label="Categorias"></nav>
-  <input id="search" type="search" placeholder="Buscar por código ou nome do produto…" aria-label="Buscar">
   <div class="promo">Somente produtos em promoção. Para ver toda a linha: <a href="https://bellarep.com.br" target="_blank" rel="noopener"><b>bellarep.com.br</b></a>.<br><b>Como funciona:</b> escolha as quantidades, toque em <b>Ver pedido / Finalizar</b>, preencha os dados e envie o PDF do pedido para a Bella Rep pelo WhatsApp.</div>
   <div id="list"></div>
 </main>
