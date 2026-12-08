@@ -114,7 +114,7 @@ label em{color:var(--red);font-style:normal}
   <div id="brand">
     <img class="bella" src="logos/bella.png" alt="Bella Representações">
     <div class="ttl"><h1>Pedido Promoção</h1>
-      <p><b>Desconto especial de 36,64%</b> sobre a Tabela. Preços já com o desconto.</p></div>
+      <p><b>Desconto especial de 36,64%</b> sobre a Tabela. <b style="color:#ffd37a">Válido até 14/12.</b></p></div>
     <div class="marcas"><img class="cel" src="logos/celebrate.png" alt="Dylan Celebrate"></div>
   </div>
   <div id="bar">
@@ -126,11 +126,11 @@ label em{color:var(--red);font-style:normal}
 
 <main class="wrap">
   <nav id="cats" aria-label="Categorias"></nav>
-  <div class="tier"><b class="t">🏷️ PROMOÇÃO ESPECIAL: 36,64% de desconto</b><div class="hint" style="font-size:13px">Sobre a Tabela. Os preços abaixo já estão com o desconto aplicado.</div></div>
+  <div class="tier"><b class="t">🏷️ PROMOÇÃO ESPECIAL: 36,64% de desconto · válida até 14/12</b><div class="hint" style="font-size:13px">Sobre a Tabela. Os preços abaixo já estão com o desconto aplicado.</div></div>
   <div class="promo"><b>Como funciona:</b> escolha as quantidades, toque em <b>Ver pedido / Finalizar</b>, preencha os dados e envie o PDF do pedido para a Bella Rep pelo WhatsApp.</div>
   <div id="list"></div>
 </main>
-<footer class="note">Preços de tabela riscados; valor final já com o desconto especial de 36,64%. Bonificação: 1 peça a cada 5 do mesmo item. Para estados com Substituição Tributária será acrescido ICMS/ST calculado pelo IVA. Fotos ilustrativas. Sujeito à confirmação de estoque pelo representante.</footer>
+<footer class="note">Preços de tabela riscados; promoção válida até 14/12; valor final já com o desconto especial de 36,64%. Bonificação: 1 peça a cada 5 do mesmo item. Para estados com Substituição Tributária será acrescido ICMS/ST calculado pelo IVA. Fotos ilustrativas. Sujeito à confirmação de estoque pelo representante.</footer>
 
 <!-- Resumo + finalizar -->
 <div class="ov" id="ovOrder"><div class="panel">
@@ -261,7 +261,7 @@ async function buildPdf(d){
   let lx=W-M-59;[['celebrate',9]].forEach(([k,h])=>{const m=L[k];if(!m)return;const w=h*m.r;doc.addImage(m.u,'JPEG',lx,12-h/2,w,h);lx+=w+4})};
  head();let y=30;doc.setTextColor(0);
  doc.setFontSize(10);doc.setFont('helvetica','bold');doc.text('Dados do cliente',M,y);y+=5;doc.setFont('helvetica','normal');doc.setFontSize(9.5);
- const kv=[['Desconto especial','36,64% sobre Tabela'],['Empresa',d.emp],['CNPJ',d.cnpj||'-'],['Transportadora',d.tr],['Prazo',d.pz||'A definir pelo representante']];
+ const kv=[['Desconto especial','36,64% sobre Tabela (válido até 14/12)'],['Empresa',d.emp],['CNPJ',d.cnpj||'-'],['Transportadora',d.tr],['Prazo',d.pz||'A definir pelo representante']];
  if(d.obs)kv.push(['Observações',d.obs]);
  kv.forEach(([k,v])=>{const l=doc.splitTextToSize(String(v),150);doc.setFont('helvetica','bold');doc.text(k+':',M,y);doc.setFont('helvetica','normal');doc.text(l,M+32,y);y+=5*l.length});
  y+=3;
@@ -286,7 +286,7 @@ async function buildPdf(d){
  y+=4;doc.setFillColor(244,244,246);doc.rect(M,y,190,14,'F');doc.setFontSize(10);doc.setFont('helvetica','normal');doc.setTextColor(0);doc.text(`${d.itens.length} itens  |  ${pcs} peças + ${bon} bonificadas`,M+3,y+8.5);
  doc.setFont('helvetica','bold');doc.setFontSize(13);doc.text('TOTAL: '+brl(tot),M+187,y+9,{align:'right'});
  y+=19;doc.setFontSize(7.5);doc.setFont('helvetica','normal');doc.setTextColor(110);
- doc.text(doc.splitTextToSize('Pedido sujeito à confirmação de estoque e condições pelo representante. Valores já com o desconto especial de 36,64%. Bonificação: 1 peça a cada 5 do mesmo item. Para estados com Substituição Tributária será acrescido ICMS/ST calculado pelo IVA.',190),M,y);
+ doc.text(doc.splitTextToSize('Pedido sujeito à confirmação de estoque e condições pelo representante. Promoção válida até 14/12. Valores já com o desconto especial de 36,64%. Bonificação: 1 peça a cada 5 do mesmo item. Para estados com Substituição Tributária será acrescido ICMS/ST calculado pelo IVA.',190),M,y);
  const n=doc.getNumberOfPages();for(let i=1;i<=n;i++){doc.setPage(i);doc.setFontSize(7.5);doc.text(`Página ${i}/${n}`,W-M,292,{align:'right'})}
  return doc.output('blob')}
 
