@@ -4,8 +4,8 @@
  "config": {
   "whatsapp": "5531973103338",
   "rodape_pdf": "Pedido enviado pelo cliente; a equipe confirmará disponibilidade e condições.",
-  "email_endpoint": "",
-  "email_token": ""
+  "email_endpoint": "https://script.google.com/macros/s/AKfycbz7-mJN4umhALmZl1Ic9NpVfWxODX25QJNFaW7FKbrpupBQSkb-x90GpVpj33VydUmJlw/exec",
+  "email_token": "bella2026xk9"
  },
  "regioes": {
   "R1": {
