@@ -31,9 +31,12 @@ img{max-width:100%}
 
 /* ---------- ABERTURA ---------- */
 #t-abertura{min-height:100vh;min-height:100dvh;background:#000;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 20px 36px;text-align:center}
-#t-abertura .logo-bella{width:min(62vw,300px);height:auto;margin-bottom:8px}
-#t-abertura h1{font-size:1.15rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:6px 0 4px}
-#t-abertura p{color:#b7bcc4;margin:0 0 28px}
+#t-abertura .logo-bella{width:min(62vw,300px);height:auto;margin-bottom:14px}
+#t-abertura .grupo{width:100%;max-width:420px;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:2px 0 18px}
+#t-abertura .grupo span{background:#fff;border-radius:12px;height:62px;display:flex;align-items:center;justify-content:center;padding:10px 14px}
+#t-abertura .grupo img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+#t-abertura h1{font-size:1.15rem;font-weight:700;line-height:1.35;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:6px 0 16px}
+#t-abertura p{color:#b7bcc4;margin:0 0 16px}
 #t-abertura .opts{width:100%;max-width:420px;display:grid;gap:14px}
 .reg{background:#14151a;border:2px solid #2a2c33;border-radius:18px;color:#fff;padding:20px 18px;text-align:left;display:block;width:100%}
 .reg:active{border-color:var(--gold)}
@@ -194,7 +197,8 @@ input:focus{outline:none;border-color:var(--brand)}
 <!-- 1. ABERTURA -->
 <section id="t-abertura">
   <img class="logo-bella" src="logos/bella-rep.png" alt="Bella Representações">
-  <h1>Pedidos online</h1>
+  <h1>PEDIDOS ON LINE<br>GRUPO DYLAN</h1>
+  <div class="grupo"><span><img src="logos/dylan.png" alt="Dylan"></span><span><img src="logos/duonn.png" alt="Duonn"></span><span><img src="logos/celebrate.png" alt="Dylan Celebrate"></span><span><img src="logos/roxtone.png" alt="Roxtone"></span></div>
   <p>Selecione a região da sua loja</p>
   <div class="opts">
     <button class="reg" data-reg="R1"><i>›</i><b id="rot-r1">Outros estados / Extrema-MG</b><span>Tabela Região 1</span></button>
