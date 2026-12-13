@@ -1,0 +1,45 @@
+PEDIDOS DO GRUPO DYLAN - Bella Representacoes
+
+Publicar: envie TODO o conteudo desta pasta para o repositorio do GitHub Pages
+(index.html, admin.html, motor.js, politicas.json, precos-*.json, pastas logos e fotos).
+Abra sempre pelo endereco publicado (nao clique duas vezes no index.html).
+
+Ativar outra empresa (ex.: Dylan):
+ 1) criar precos-dylan-r1.json e precos-dylan-r2.json (mesmo formato dos arquivos da Duonn);
+ 2) em politicas.json, trocar "ativa": false por true na empresa (ou use o admin e baixe o arquivo).
+
+Alterar descontos/promocoes: abra /admin.html (sem link na pagina principal), ajuste,
+clique em "Baixar politicas.json" e SUBSTITUA o politicas.json do repositorio.
+
+Codigos dos produtos: nas tabelas em PDF nao ha codigo, entao "codigo" = nome do modelo.
+Para usar o codigo real, edite o campo "codigo" nos dois precos-duonn-*.json (mesmo codigo em R1 e R2).
+
+FOTO AMPLIADA COM PREÇOS
+- Ao clicar na miniatura, a foto grande abre com o preço de tabela, o preço mínimo e o passo a passo dos descontos, calculados a partir do politicas.json (regras ativas e dentro da validade) e da região escolhida.
+- Vale para qualquer empresa: ao ativar Dylan ou Roxtone (ativa:true + regras no politicas.json + arquivos precos-<empresa>-r1/r2.json), a foto ampliada já mostra os valores sem mexer no código. Empresa sem regras mostra só o preço de tabela.
+- Na foto ampliada há os botões "Enviar pelo WhatsApp" (celular: abre o compartilhamento com a imagem PNG; computador: copia a imagem para colar na conversa), "Baixar imagem" e "Copiar imagem". A imagem inclui foto, preço de tabela, preço mínimo e o passo a passo.
+
+DYLAN (ativa desde 13/12/2026)
+- Tabela Dylan Dezembro 2026 (Regional 1 e Regional 2): 103 itens (79 produtos + 21 acessorios; DLS-8, DG-86, DE-225 e DE-515 com uma linha por cor).
+- Arquivos: precos-dylan-r1.json e precos-dylan-r2.json; fotos em fotos/ e fotos/grande/.
+- Politica comercial: a mesma ja cadastrada (10% comercial, 12% qtd, 10% mix, 14% Regiao 2).
+- O "Preco Minimo Sugerido" (PMS) da tabela Regional 1 NAO e usado; o minimo mostrado vem das regras.
+- AXD-500 (analisador de espectro) ficou de fora: sem preco na tabela.
+
+ROXTONE (ativa)
+- 62 produtos, precos-roxtone-r1.json / r2.json (lista Novembro/2026).
+- Cada produto tem "emb" (quantidade da embalagem = Pack 1 da planilha Roxtone_Packs.xlsx) e aparece na tela como "CODIGO (EmbN)".
+- Regra de quantidade: o desconto de -12% entra ACIMA da embalagem (embalagem 10 -> a partir de 11 unidades). No politicas.json: condicao {"acima_embalagem": true}. No admin, marque "Acima da embalagem".
+- Demais regras iguais as da Dylan (-10% comercial, -10% mix 2+ produtos, -14% Regiao 2).
+- Para mudar a embalagem de um produto, edite o campo "emb" nos dois arquivos de preco e no nome ("nome").
+
+PROMOCOES (politicas.json, campo "promocoes" da empresa)
+- Promocao com "substitui_politica": true troca as regras normais pelas regras da promocao enquanto estiver vigente. Validade "fim": "2026-12-18" vale ate 23:59:59 de 18/12 (Brasilia); em 19/12 volta sozinha a politica normal (nao precisa mexer em nada).
+- Duonn e Celebrate (ate 18/12): -10% / -12% / -20% em qualquer quantidade e qualquer numero de produtos (+ -14% na Regiao 2).
+- Brindes: "brindes": [{"codigos":[...],"compre":3,"leve":4}] (sem "codigos" = todos). Repete a cada bloco (Duonn AXIOS 24/32 e ATRIUM 20/32: paga 6 -> leva 8; Celebrate: compre 5 leve 6). O brinde nao entra no valor, aparece no pedido e no PDF.
+- Para encerrar antes: "ativa": false na promocao.
+
+E-MAIL AUTOMATICO DO PEDIDO (opcional)
+- Desligado ate preencher config.email_endpoint (e email_token) no politicas.json.
+- O e-mail (com o PDF anexo) sai quando o cliente clica em "Baixar PDF" ou "Enviar pelo WhatsApp" (assim as observacoes ja estao no PDF). Nao reenvia o mesmo pedido, a menos que as observacoes mudem.
+- Os destinatarios ficam no Google Apps Script (apps-script-email.gs, enviado a parte), nao no site.

@@ -1,0 +1,142 @@
+{
+ "empresa": "dylan-celebrate",
+ "regiao": "R1",
+ "fonte": "Tabela Celebrate Novembro 26 - Regional 1",
+ "itens": [
+  {
+   "codigo": "DC-1000",
+   "nome": "DC-1000",
+   "descricao": "Microfone sem fio com transmissão digital em 2.4 GHz, conexão automática e bateria recarregável de longa duração. Compatível com várias caixas de som e sistemas.",
+   "marca": "CELEBRATE",
+   "foto": "fotos/dc-1000.jpg",
+   "foto_grande": "fotos/grande/dc-1000.jpg",
+   "preco": 418.0
+  },
+  {
+   "codigo": "DC-2000",
+   "nome": "DC-2000",
+   "descricao": "Microfone sem fio 2.4 GHz com som claro e forte, conexão automática e bateria recarregável. Ideal para apresentações, karaokê e eventos. Compatível com várias caixas de som e sistemas.",
+   "marca": "CELEBRATE",
+   "foto": "fotos/dc-2000.jpg",
+   "foto_grande": "fotos/grande/dc-2000.jpg",
+   "preco": 599.0
+  },
+  {
+   "codigo": "DC-3000",
+   "nome": "DC-3000",
+   "descricao": "Microfone sem fio 2.4 GHz com som claro e forte, conexão automática e compatibilidade com diversos sistemas via Mic-in. Ideal para eventos, apresentações e uso doméstico, agregando valor à produção de conteúdo.",
+   "marca": "CELEBRATE",
+   "foto": "fotos/dc-3000.jpg",
+   "foto_grande": "fotos/grande/dc-3000.jpg",
+   "preco": 676.0
+  },
+  {
+   "codigo": "DC-3000 PLUS",
+   "nome": "DC-3000 PLUS",
+   "descricao": "Microfone sem fio 2.4 GHz com som claro e forte, ideal para apresentações e karaokê. Conexão automática, compatível com caixas de som, placas de áudio e dispositivos via USB-C, Mic-in e saída XLR balanceada. Plug and play, sem necessidade de drivers.",
+   "marca": "CELEBRATE",
+   "foto": "fotos/dc-3000-plus.jpg",
+   "foto_grande": "fotos/grande/dc-3000-plus.jpg",
+   "preco": 773.0
+  },
+  {
+   "codigo": "TM-2",
+   "nome": "TM-2",
+   "descricao": "Um par de microfones lapela wireless, USB com estojo recarregável.",
+   "marca": "CELEBRATE",
+   "foto": "fotos/tm-2.jpg",
+   "foto_grande": "fotos/grande/tm-2.jpg",
+   "preco": 355.0
+  },
+  {
+   "codigo": "TM-6 COMBO",
+   "nome": "TM-6 COMBO",
+   "descricao": "Kit wireless câmera + USB tipo C + Lightning",
+   "marca": "CELEBRATE",
+   "foto": "fotos/tm-6-combo.jpg",
+   "foto_grande": "fotos/grande/tm-6-combo.jpg",
+   "preco": 651.0
+  },
+  {
+   "codigo": "TM-6",
+   "nome": "TM-6",
+   "descricao": "Kit wireless câmera + USB tipo C. Range de frequência 622 – 684 MHz",
+   "marca": "CELEBRATE",
+   "foto": "fotos/tm-6.jpg",
+   "foto_grande": "fotos/grande/tm-6.jpg",
+   "preco": 592.0
+  },
+  {
+   "codigo": "DL-500 CINZA",
+   "nome": "DL-500 CINZA",
+   "descricao": "Fone Bluetooth. Som de alta qualidade. Bateria recarregável: duração de 25 horas. Faixa de frequência de áudio: 20 Hz - 20 kHz.",
+   "marca": "CELEBRATE",
+   "foto": "fotos/dl-500-cinza.jpg",
+   "foto_grande": "fotos/grande/dl-500-cinza.jpg",
+   "preco": 116.0
+  },
+  {
+   "codigo": "DL-500 PRETO",
+   "nome": "DL-500 PRETO",
+   "descricao": "Fone Bluetooth. Som de alta qualidade. Bateria recarregável: duração de 25 horas. Faixa de frequência de áudio: 20 Hz - 20 kHz.",
+   "marca": "CELEBRATE",
+   "foto": "fotos/dl-500-preto.jpg",
+   "foto_grande": "fotos/grande/dl-500-preto.jpg",
+   "preco": 116.0
+  },
+  {
+   "codigo": "DL-900 CINZA",
+   "nome": "DL-900 CINZA",
+   "descricao": "Fone Bluetooth com som superior, cancelamento de ruído de até 35 dB e bateria de longa duração (até 60h). Uso com ou sem fio, 3 modos de uso e microfone de alta performance.",
+   "marca": "CELEBRATE",
+   "foto": "fotos/dl-900-cinza.jpg",
+   "foto_grande": "fotos/grande/dl-900-cinza.jpg",
+   "preco": 246.0
+  },
+  {
+   "codigo": "DL-900 PRETO",
+   "nome": "DL-900 PRETO",
+   "descricao": "Fone Bluetooth com som superior, cancelamento de ruído de até 35 dB e bateria de longa duração (até 60h). Uso com ou sem fio, 3 modos de uso e microfone de alta performance.",
+   "marca": "CELEBRATE",
+   "foto": "fotos/dl-900-preto.jpg",
+   "foto_grande": "fotos/grande/dl-900-preto.jpg",
+   "preco": 246.0
+  },
+  {
+   "codigo": "DC-25 BRANCO",
+   "nome": "DC-25 BRANCO",
+   "descricao": "Fone de ouvido in-ear com microfone e X Drivers.",
+   "marca": "CELEBRATE",
+   "foto": "fotos/dc-25-branco.jpg",
+   "foto_grande": "fotos/grande/dc-25-branco.jpg",
+   "preco": 89.0
+  },
+  {
+   "codigo": "DC-25 PRETO",
+   "nome": "DC-25 PRETO",
+   "descricao": "Fone de ouvido in-ear com microfone e X Drivers.",
+   "marca": "CELEBRATE",
+   "foto": "fotos/dc-25-preto.jpg",
+   "foto_grande": "fotos/grande/dc-25-preto.jpg",
+   "preco": 89.0
+  },
+  {
+   "codigo": "AT-10 BRANCO",
+   "nome": "AT-10 BRANCO",
+   "descricao": "Fone de ouvido in-ear tipo airpod sem fio, com microfone e recarregável.",
+   "marca": "CELEBRATE",
+   "foto": "fotos/at-10-branco.jpg",
+   "foto_grande": "fotos/grande/at-10-branco.jpg",
+   "preco": 273.0
+  },
+  {
+   "codigo": "AT-10 PRETO",
+   "nome": "AT-10 PRETO",
+   "descricao": "Fone de ouvido in-ear tipo airpod sem fio, com microfone e recarregável.",
+   "marca": "CELEBRATE",
+   "foto": "fotos/at-10-preto.jpg",
+   "foto_grande": "fotos/grande/at-10-preto.jpg",
+   "preco": 273.0
+  }
+ ]
+}

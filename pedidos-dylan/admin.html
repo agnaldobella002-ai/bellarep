@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin | Políticas de desconto</title>
+<style>
+:root{--ink:#15171a;--mut:#6b7280;--line:#e4e6ea;--bg:#f4f5f7;--ok:#14804a;--err:#b42318;--gold:#d9a863}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.4}
+header{background:#000;color:#fff;padding:14px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header img{height:40px}
+header h1{font-size:1.1rem;margin:0;flex:1}
+main{max-width:1000px;margin:0 auto;padding:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
+.card h2{margin:0 0 10px;font-size:1.1rem}
+.aviso{background:#fff8e8;border:2px solid var(--gold);border-radius:12px;padding:12px 14px;margin-bottom:16px}
+.err{background:#fdecea;border:1px solid #f5c2bd;color:var(--err);border-radius:12px;padding:12px;margin-bottom:16px;font-weight:600}
+button,.btn{font:inherit;cursor:pointer;border:0;border-radius:10px;background:var(--ink);color:#fff;padding:9px 14px;font-weight:600}
+button.sec{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
+button.sm{padding:5px 10px;font-size:.85rem}
+button.danger{background:#fff;color:var(--err);border:1.5px solid var(--err)}
+button.ok{background:var(--ok)}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-size:.78rem;text-transform:uppercase}
+.pill{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.78rem;font-weight:700}
+.pill.on{background:#e6f6ec;color:#0d6a3c}.pill.off{background:#eceef1;color:#59606b}.pill.exp{background:#fdecea;color:var(--err)}.pill.fut{background:#fff1d6;color:#8a5a00}
+label{display:block;font-size:.85rem;font-weight:600;margin:10px 0 4px}
+input,select{font:inherit;width:100%;padding:9px 10px;border:1.5px solid var(--line);border-radius:10px;background:#fff}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+@media(max-width:640px){.g2,.g3{grid-template-columns:1fr}}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+small{color:var(--mut)}
+.emp-h{display:flex;align-items:center;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+.emp-h img{height:30px;max-width:110px;object-fit:contain}
+.emp-h h2{margin:0;flex:1}
+.sim td.n{text-align:right;white-space:nowrap}
+.total{font-size:1.2rem;font-weight:800;text-align:right;margin-top:8px}
+.tags span{display:inline-block;background:#e6f6ec;color:#0d6a3c;border-radius:999px;padding:1px 8px;font-size:.75rem;font-weight:700;margin:1px 2px 1px 0}
+.hide{display:none}
+</style>
+</head>
+<body>
+<header>
+  <img src="logos/bella-rep.png" alt="Bella Representações">
+  <h1>Admin · Políticas comerciais</h1>
+  <button class="ok" id="baixar">Baixar politicas.json</button>
+</header>
+<main>
+  <div class="aviso"><b>Como funciona:</b> esta página <u>não altera o site</u>. Ela edita uma cópia das políticas no seu navegador. Depois de ajustar, clique em <b>Baixar politicas.json</b> e <b>substitua o arquivo <code>politicas.json</code> do repositório</b> (GitHub) para as mudanças valerem na página de pedidos. Enquanto o arquivo não for substituído, os clientes continuam vendo as regras antigas.</div>
+  <div id="erro"></div>
+  <div class="card" id="carregar" style="display:none">
+    <h2>Carregar politicas.json manualmente</h2>
+    <p>Não foi possível ler o arquivo do servidor. Selecione o arquivo no seu computador:</p>
+    <input type="file" id="arq" accept=".json,application/json">
+  </div>
+  <div id="empresas"></div>
+
+  <div class="card" id="form-card">
+    <h2 id="form-tit">Adicionar regra</h2>
+    <div class="g3">
+      <div><label>Empresa</label><select id="f-emp"></select></div>
+      <div><label>Tipo</label>
+        <select id="f-tipo">
+          <option value="comercial">comercial (todos os itens)</option>
+          <option value="quantidade_por_produto">quantidade_por_produto</option>
+          <option value="minimo_skus">minimo_skus</option>
+          <option value="regiao">regiao</option>
+          <option value="promocao">promocao</option>
+        </select></div>
+      <div><label>Desconto (%)</label><input id="f-pct" type="number" step="0.01" min="0" max="100"></div>
+    </div>
+    <div class="g2">
+      <div><label>ID (único)</label><input id="f-id" placeholder="ex.: duonn-promo-natal"></div>
+      <div><label>Nome (aparece no carrinho e no PDF)</label><input id="f-nome"></div>
+    </div>
+    <div class="g3">
+      <div id="w-qtd"><label>Qtd mínima por produto</label><input id="f-qtd" type="number" min="1" value="2"><label style="display:block;margin-top:6px"><input id="f-emb" type="checkbox"> Acima da embalagem (embalagem + 1)</label></div>
+      <div id="w-skus"><label>Nº mínimo de SKUs no pedido</label><input id="f-skus" type="number" min="1" value="2"></div>
+      <div><label>Região (opcional)</label><select id="f-reg"><option value="">todas</option><option value="R1">R1</option><option value="R2">R2</option></select></div>
+    </div>
+    <div class="g2">
+      <div><label>Marcas (opcional, separadas por vírgula)</label><input id="f-marcas" placeholder="ex.: DUONN"></div>
+      <div><label>Códigos (opcional, separados por vírgula)</label><input id="f-codigos" placeholder="ex.: ATRIUM 12, AXIOS 16"></div>
+    </div>
+    <div class="g3">
+      <div><label>Válida a partir de (Brasília, opcional)</label><input id="f-ini" type="datetime-local"></div>
+      <div><label>Válida até (Brasília, opcional)</label><input id="f-fim" type="datetime-local"></div>
+      <div><label>Situação</label><select id="f-ativa"><option value="1">ativa</option><option value="0">desativada</option></select></div>
+    </div>
+    <p><small>Sem região/marcas/códigos a regra vale para a empresa toda. Para uma promoção por marca, lista de códigos ou região, preencha o campo correspondente. A ordem das regras na lista é a ordem da cascata.</small></p>
+    <div class="row"><button id="f-salvar">Salvar regra</button><button class="sec" id="f-cancelar">Limpar</button></div>
+    <div id="f-msg" style="margin-top:8px;color:var(--err);font-weight:600"></div>
+  </div>
+
+  <div class="card">
+    <h2>Simulador de preço</h2>
+    <div class="g3">
+      <div><label>Empresa</label><select id="s-emp"></select></div>
+      <div><label>Região</label><select id="s-reg"><option value="R1">Região 1</option><option value="R2">Região 2</option></select></div>
+      <div><label>Data/hora da simulação (Brasília)</label><input id="s-data" type="datetime-local"></div>
+    </div>
+    <div id="s-linhas"></div>
+    <div class="row" style="margin-top:8px"><button class="sec" id="s-add">+ Adicionar item</button></div>
+    <div id="s-res"></div>
+  </div>
+</main>
+<script src="motor.js"></script>
+<script>
+(function(){
+'use strict';
+var $=function(s){return document.querySelector(s)};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var P=null, precos={}, editando=null, simLinhas=[{cod:'',qtd:2},{cod:'',qtd:1}];
+
+function carregar(){
+  fetch('politicas.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+   .then(function(p){usar(p)})
+   .catch(function(e){$('#erro').innerHTML='<div class="err">Não foi possível carregar politicas.json ('+esc(e.message)+').</div>';$('#carregar').style.display='block'});
+}
+function usar(p){
+  if(!p||!Array.isArray(p.empresas)) {$('#erro').innerHTML='<div class="err">Arquivo inválido: falta a lista "empresas".</div>';return}
+  P=p;$('#erro').innerHTML='';$('#carregar').style.display='none';
+  ['f-emp','s-emp'].forEach(function(id){$('#'+id).innerHTML=P.empresas.map(function(e){return '<option value="'+esc(e.id)+'">'+esc(e.nome)+'</option>'}).join('')});
+  var at=P.empresas.filter(function(e){return e.ativa})[0];if(at)$('#s-emp').value=at.id;$('#s-data').value=localISO(new Date());
+  desenhar();simular();
+}
+function localISO(d){var f=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).format(d);return f.replace(' ','T')}
+function estado(r,agora){
+  if(r.ativa===false) return '<span class="pill off">desativada</span>';
+  var v=r.validade; if(v){var i=Motor.parseBR(v.inicio,false),f=Motor.parseBR(v.fim,true);
+    if(i&&agora<i) return '<span class="pill fut">futura</span>'; if(f&&agora>f) return '<span class="pill exp">expirada</span>';}
+  return '<span class="pill on">vigente</span>';
+}
+function cond(r){
+  var c=r.condicao||{},o=[];
+  if(r.tipo==='quantidade_por_produto') o.push(c.acima_embalagem?'qtd acima da embalagem':'qtd ≥ '+(c.qtd_min_produto||2)+' do produto');
+  if(r.tipo==='minimo_skus') o.push('≥ '+(c.skus_min||2)+' SKUs');
+  if(c.regiao) o.push('região '+c.regiao);
+  if(c.marcas&&c.marcas.length) o.push('marca: '+c.marcas.join(', '));
+  if(c.codigos&&c.codigos.length) o.push('códigos: '+c.codigos.join(', '));
+  return o.join(' · ')||'todos os itens';
+}
+function valTxt(v){if(!v||(!v.inicio&&!v.fim))return '—';return (v.inicio?v.inicio.replace('T',' '):'…')+' → '+(v.fim?v.fim.replace('T',' '):'…')}
+function desenhar(){
+  var agora=new Date(),h='';
+  P.empresas.forEach(function(e,ei){
+    h+='<div class="card"><div class="emp-h"><img src="'+esc(e.logo||'')+'" alt=""><h2>'+esc(e.nome)+' <small>('+esc(e.id)+')</small></h2>'+
+       '<span class="pill '+(e.ativa?'on':'off')+'">'+(e.ativa?'empresa ativa':'em breve')+'</span>'+
+       '<button class="sec sm" data-tg-emp="'+ei+'">'+(e.ativa?'Desativar empresa':'Ativar empresa')+'</button></div>';
+    if(!(e.regras||[]).length) h+='<p><small>Sem regras cadastradas (a definir).</small></p>';
+    else{
+      h+='<table><thead><tr><th>#</th><th>Regra</th><th>%</th><th>Condição</th><th>Validade (BR)</th><th>Situação</th><th></th></tr></thead><tbody>';
+      e.regras.forEach(function(r,ri){
+        h+='<tr><td>'+(ri+1)+'</td><td><b>'+esc(r.nome)+'</b><br><small>'+esc(r.id)+' · '+esc(r.tipo)+'</small></td><td>−'+r.percentual+'%</td><td>'+esc(cond(r))+'</td><td>'+esc(valTxt(r.validade))+'</td><td>'+estado(r,agora)+'</td>'+
+          '<td><div class="row"><button class="sec sm" data-up="'+ei+':'+ri+'" title="Subir">↑</button><button class="sec sm" data-dn="'+ei+':'+ri+'" title="Descer">↓</button>'+
+          '<button class="sec sm" data-ed="'+ei+':'+ri+'">Editar</button><button class="sec sm" data-at="'+ei+':'+ri+'">'+(r.ativa===false?'Ativar':'Desativar')+'</button><button class="danger sm" data-rm="'+ei+':'+ri+'">Excluir</button></div></td></tr>';
+      });
+      h+='</tbody></table>';
+    }
+    h+='</div>';
+  });
+  $('#empresas').innerHTML=h;
+}
+function idx(s){var p=s.split(':');return [+p[0],+p[1]]}
+document.addEventListener('click',function(ev){
+  var t=ev.target,b;
+  if(b=t.closest('[data-tg-emp]')){var e=P.empresas[+b.getAttribute('data-tg-emp')];e.ativa=!e.ativa;desenhar();simular();return}
+  if(b=t.closest('[data-up]')){var i=idx(b.getAttribute('data-up')),a=P.empresas[i[0]].regras;if(i[1]>0){var x=a[i[1]];a[i[1]]=a[i[1]-1];a[i[1]-1]=x}desenhar();simular();return}
+  if(b=t.closest('[data-dn]')){var i=idx(b.getAttribute('data-dn')),a=P.empresas[i[0]].regras;if(i[1]<a.length-1){var x=a[i[1]];a[i[1]]=a[i[1]+1];a[i[1]+1]=x}desenhar();simular();return}
+  if(b=t.closest('[data-at]')){var i=idx(b.getAttribute('data-at')),r=P.empresas[i[0]].regras[i[1]];r.ativa=(r.ativa===false);desenhar();simular();return}
+  if(b=t.closest('[data-rm]')){var i=idx(b.getAttribute('data-rm')),r=P.empresas[i[0]].regras[i[1]];if(confirm('Excluir a regra "'+r.nome+'"?')){P.empresas[i[0]].regras.splice(i[1],1);desenhar();simular()}return}
+  if(b=t.closest('[data-ed]')){var i=idx(b.getAttribute('data-ed'));editar(i[0],i[1]);return}
+});
+function toLocal(s){return s?(s.length===10?s+'T00:00':s):''}
+function editar(ei,ri){
+  var e=P.empresas[ei],r=e.regras[ri],c=r.condicao||{};editando={ei:ei,ri:ri};
+  $('#form-tit').textContent='Editar regra: '+r.nome;
+  $('#f-emp').value=e.id;$('#f-emp').disabled=true;$('#f-tipo').value=r.tipo;$('#f-pct').value=r.percentual;$('#f-id').value=r.id;$('#f-nome').value=r.nome;
+  $('#f-qtd').value=c.qtd_min_produto||2;$('#f-emb').checked=!!c.acima_embalagem;$('#f-skus').value=c.skus_min||2;$('#f-reg').value=c.regiao||'';
+  $('#f-marcas').value=(c.marcas||[]).join(', ');$('#f-codigos').value=(c.codigos||[]).join(', ');
+  var v=r.validade||{};$('#f-ini').value=toLocal(v.inicio);$('#f-fim').value=toLocal(v.fim);$('#f-ativa').value=r.ativa===false?'0':'1';
+  ajustarCampos();$('#form-card').scrollIntoView({behavior:'smooth'});
+}
+function limpar(){
+  editando=null;$('#form-tit').textContent='Adicionar regra';$('#f-emp').disabled=false;
+  ['f-pct','f-id','f-nome','f-marcas','f-codigos','f-ini','f-fim'].forEach(function(i){$('#'+i).value=''});
+  $('#f-qtd').value=2;$('#f-emb').checked=false;$('#f-skus').value=2;$('#f-reg').value='';$('#f-ativa').value='1';$('#f-tipo').value='comercial';$('#f-msg').textContent='';ajustarCampos();
+}
+function ajustarCampos(){var t=$('#f-tipo').value;$('#w-qtd').style.opacity=t==='quantidade_por_produto'?1:.35;$('#w-skus').style.opacity=t==='minimo_skus'?1:.35}
+$('#f-tipo').addEventListener('change',ajustarCampos);
+$('#f-cancelar').addEventListener('click',limpar);
+function lista(s){return s.split(',').map(function(x){return x.trim()}).filter(Boolean)}
+$('#f-salvar').addEventListener('click',function(){
+  var msg=$('#f-msg');msg.textContent='';
+  var tipo=$('#f-tipo').value,pct=parseFloat($('#f-pct').value),id=$('#f-id').value.trim(),nome=$('#f-nome').value.trim();
+  if(!id||!nome) return msg.textContent='Informe ID e nome.';
+  if(!(pct>=0&&pct<=100)) return msg.textContent='Informe um percentual entre 0 e 100.';
+  var reg=$('#f-reg').value; if(tipo==='regiao'&&!reg) return msg.textContent='Para o tipo "regiao", escolha a região.';
+  var ini=$('#f-ini').value,fim=$('#f-fim').value; if(ini&&fim&&ini>fim) return msg.textContent='A data inicial é depois da final.';
+  var emp=editando?P.empresas[editando.ei]:P.empresas.filter(function(e){return e.id===$('#f-emp').value})[0];
+  var dup=false;P.empresas.forEach(function(e,ei){(e.regras||[]).forEach(function(r,ri){if(r.id===id&&!(editando&&editando.ei===ei&&editando.ri===ri))dup=true})});
+  if(dup) return msg.textContent='Já existe uma regra com esse ID.';
+  var c={};
+  if(tipo==='quantidade_por_produto') {c.qtd_min_produto=parseInt($('#f-qtd').value,10)||2;if($('#f-emb').checked)c.acima_embalagem=true;}
+  if(tipo==='minimo_skus') c.skus_min=parseInt($('#f-skus').value,10)||2;
+  if(reg) c.regiao=reg; var m=lista($('#f-marcas').value),cd=lista($('#f-codigos').value);
+  if(m.length) c.marcas=m; if(cd.length) c.codigos=cd;
+  var r={id:id,nome:nome,tipo:tipo,percentual:pct,ativa:$('#f-ativa').value==='1',condicao:c,validade:(ini||fim)?{inicio:ini||null,fim:fim||null}:null};
+  if(!emp.regras) emp.regras=[];
+  if(editando) emp.regras[editando.ri]=r; else emp.regras.push(r);
+  limpar();desenhar();simular();
+});
+
+/* ---- simulador ---- */
+function carregarPrecos(emp,reg){
+  var k=emp+'|'+reg; if(precos[k]) return Promise.resolve(precos[k]);
+  return fetch('precos-'+emp+'-'+reg.toLowerCase()+'.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('sem arquivo de preços ('+r.status+')');return r.json()}).then(function(d){precos[k]=d;return d});
+}
+function desenharLinhas(itens){
+  var opts='<option value="">— item —</option>'+itens.map(function(i){return '<option value="'+esc(i.codigo)+'">'+esc(i.codigo)+'</option>'}).join('');
+  $('#s-linhas').innerHTML=simLinhas.map(function(l,n){
+    return '<div class="g3" style="grid-template-columns:2fr 1fr auto;align-items:end"><div><label>Item</label><select data-sl="'+n+'">'+opts.replace('value="'+esc(l.cod)+'"','value="'+esc(l.cod)+'" selected')+'</select></div><div><label>Quantidade</label><input type="number" min="1" value="'+l.qtd+'" data-sq="'+n+'"></div><button class="danger sm" data-sx="'+n+'">×</button></div>';
+  }).join('');
+}
+function simular(){
+  var emp=$('#s-emp').value,reg=$('#s-reg').value;
+  carregarPrecos(emp,reg).then(function(d){
+    simLinhas.forEach(function(l){if(!l.cod||!d.itens.some(function(i){return i.codigo===l.cod})) l.cod=''});
+    simLinhas.forEach(function(l,n){if(!l.cod&&d.itens[n]) l.cod=d.itens[n].codigo});
+    desenharLinhas(d.itens);
+    var agora=Motor.parseBR($('#s-data').value||localISO(new Date()),false)||new Date();
+    var its=simLinhas.filter(function(l){return l.cod&&l.qtd>0}).map(function(l){var i=d.itens.filter(function(x){return x.codigo===l.cod})[0];return {codigo:i.codigo,nome:i.nome,marca:i.marca,emb:i.emb,preco:i.preco,qtd:l.qtd}});
+    var e=P.empresas.filter(function(x){return x.id===emp})[0];
+    var r=Motor.calcular(e,reg,its,agora);
+    $('#s-res').innerHTML=r.linhas.length?('<table class="sim" style="margin-top:12px"><thead><tr><th>Item</th><th class="n">Tabela</th><th class="n">Unit. final</th><th class="n">Qtd</th><th class="n">Subtotal</th></tr></thead><tbody>'+
+      r.linhas.map(function(l){return '<tr><td><b>'+esc(l.codigo)+'</b><div class="tags">'+(l.descontos.length?l.descontos.map(function(x){return '<span>'+esc(x.nome)+' −'+x.percentual+'%</span>'}).join(''):'<small>sem desconto</small>')+'</div></td><td class="n">'+Motor.brl(l.preco)+'</td><td class="n"><b>'+Motor.brl(l.unitario)+'</b></td><td class="n">'+l.qtd+'</td><td class="n">'+Motor.brl(l.subtotal)+'</td></tr>'}).join('')+
+      '</tbody></table><div class="total">Total: '+Motor.brl(r.total)+'</div>'):'<p><small>Escolha ao menos um item.</small></p>';
+  }).catch(function(err){$('#s-linhas').innerHTML='';$('#s-res').innerHTML='<p><small>Esta empresa ainda não tem tabela de preços para a região escolhida (arquivo precos-'+esc(emp)+'-'+reg.toLowerCase()+'.json). Adicione o arquivo para simular.</small></p>'});
+}
+['s-emp','s-reg','s-data'].forEach(function(id){$('#'+id).addEventListener('change',simular)});
+$('#s-add').addEventListener('click',function(){simLinhas.push({cod:'',qtd:1});simular()});
+document.addEventListener('change',function(ev){var t=ev.target;
+  if(t.hasAttribute&&t.hasAttribute('data-sl')){simLinhas[+t.getAttribute('data-sl')].cod=t.value;simular()}
+  if(t.hasAttribute&&t.hasAttribute('data-sq')){simLinhas[+t.getAttribute('data-sq')].qtd=Math.max(1,parseInt(t.value,10)||1);simular()}});
+document.addEventListener('click',function(ev){var b=ev.target.closest('[data-sx]');if(b){simLinhas.splice(+b.getAttribute('data-sx'),1);simular()}});
+
+/* ---- download / arquivo manual ---- */
+$('#baixar').addEventListener('click',function(){
+  if(!P) return alert('Nada para baixar: o arquivo não foi carregado.');
+  P.atualizado=localISO(new Date()).slice(0,10);
+  var blob=new Blob([JSON.stringify(P,null,1)],{type:'application/json'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='politicas.json';document.body.appendChild(a);a.click();a.remove();
+});
+$('#arq').addEventListener('change',function(ev){var f=ev.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{usar(JSON.parse(r.result))}catch(e){$('#erro').innerHTML='<div class="err">JSON inválido: '+esc(e.message)+'</div>'}};r.readAsText(f)});
+
+limpar();carregar();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,365 @@
+{
+ "versao": 1,
+ "atualizado": "2026-12-08",
+ "config": {
+  "whatsapp": "5531973103338",
+  "rodape_pdf": "Pedido enviado pelo cliente; a equipe confirmará disponibilidade e condições.",
+  "email_endpoint": "",
+  "email_token": ""
+ },
+ "regioes": {
+  "R1": {
+   "nome": "Região 1",
+   "rotulo": "Outros estados / Extrema-MG"
+  },
+  "R2": {
+   "nome": "Região 2",
+   "rotulo": "MG"
+  }
+ },
+ "empresas": [
+  {
+   "id": "dylan",
+   "nome": "Dylan",
+   "ativa": true,
+   "cor": "#141414",
+   "logo": "logos/dylan.png",
+   "regras": [
+    {
+     "id": "dylan-comercial",
+     "nome": "Desconto comercial",
+     "tipo": "comercial",
+     "percentual": 10,
+     "ativa": true,
+     "condicao": {},
+     "validade": null
+    },
+    {
+     "id": "dylan-qtd",
+     "nome": "Quantidade (2+ do mesmo produto)",
+     "tipo": "quantidade_por_produto",
+     "percentual": 12,
+     "ativa": true,
+     "condicao": {
+      "qtd_min_produto": 2
+     },
+     "validade": null
+    },
+    {
+     "id": "dylan-skus",
+     "nome": "Mix (2+ produtos diferentes)",
+     "tipo": "minimo_skus",
+     "percentual": 10,
+     "ativa": true,
+     "condicao": {
+      "skus_min": 2
+     },
+     "validade": null
+    },
+    {
+     "id": "dylan-regiao2",
+     "nome": "Região 2 (MG)",
+     "tipo": "regiao",
+     "percentual": 14,
+     "ativa": true,
+     "condicao": {
+      "regiao": "R2"
+     },
+     "validade": null
+    }
+   ]
+  },
+  {
+   "id": "duonn",
+   "nome": "Duonn",
+   "ativa": true,
+   "cor": "#00B4E6",
+   "logo": "logos/duonn.png",
+   "regras": [
+    {
+     "id": "duonn-comercial",
+     "nome": "Desconto comercial",
+     "tipo": "comercial",
+     "percentual": 10,
+     "ativa": true,
+     "condicao": {},
+     "validade": null
+    },
+    {
+     "id": "duonn-qtd",
+     "nome": "Quantidade (2+ do mesmo produto)",
+     "tipo": "quantidade_por_produto",
+     "percentual": 12,
+     "ativa": true,
+     "condicao": {
+      "qtd_min_produto": 2
+     },
+     "validade": null
+    },
+    {
+     "id": "duonn-skus",
+     "nome": "Mix (2+ produtos diferentes)",
+     "tipo": "minimo_skus",
+     "percentual": 10,
+     "ativa": true,
+     "condicao": {
+      "skus_min": 2
+     },
+     "validade": null
+    },
+    {
+     "id": "duonn-regiao2",
+     "nome": "Região 2 (MG)",
+     "tipo": "regiao",
+     "percentual": 14,
+     "ativa": true,
+     "condicao": {
+      "regiao": "R2"
+     },
+     "validade": null
+    }
+   ],
+   "promocoes": [
+    {
+     "id": "duonn-promo-1218",
+     "nome": "Promoção Duonn",
+     "ativa": true,
+     "validade": {
+      "inicio": null,
+      "fim": "2026-12-18"
+     },
+     "substitui_politica": true,
+     "regras": [
+      {
+       "id": "duonn-promo-comercial",
+       "nome": "Desconto comercial",
+       "tipo": "comercial",
+       "percentual": 10,
+       "ativa": true,
+       "condicao": {},
+       "validade": null,
+       "texto": "desconto comercial (todos os itens)"
+      },
+      {
+       "id": "duonn-promo-qtd",
+       "nome": "Promoção: qualquer quantidade",
+       "tipo": "quantidade_por_produto",
+       "percentual": 12,
+       "ativa": true,
+       "condicao": {
+        "qtd_min_produto": 1
+       },
+       "validade": null,
+       "texto": "em qualquer quantidade"
+      },
+      {
+       "id": "duonn-promo-skus",
+       "nome": "Promoção: qualquer mix",
+       "tipo": "minimo_skus",
+       "percentual": 20,
+       "ativa": true,
+       "condicao": {
+        "skus_min": 1
+       },
+       "validade": null,
+       "texto": "em qualquer pedido, com qualquer número de produtos"
+      },
+      {
+       "id": "duonn-promo-regiao2",
+       "nome": "Região 2 (MG)",
+       "tipo": "regiao",
+       "percentual": 14,
+       "ativa": true,
+       "condicao": {
+        "regiao": "R2"
+       },
+       "validade": null,
+       "texto": "adicional, aplicado por último"
+      }
+     ],
+     "brindes": [
+      {
+       "codigos": [
+        "AXIOS 24",
+        "AXIOS 32",
+        "ATRIUM 20",
+        "ATRIUM 32"
+       ],
+       "compre": 3,
+       "leve": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dylan-celebrate",
+   "nome": "Dylan Celebrate",
+   "ativa": true,
+   "cor": "#111111",
+   "logo": "logos/celebrate.png",
+   "regras": [
+    {
+     "id": "celebrate-comercial",
+     "nome": "Desconto comercial",
+     "tipo": "comercial",
+     "percentual": 10,
+     "ativa": true,
+     "condicao": {},
+     "validade": null
+    },
+    {
+     "id": "celebrate-qtd",
+     "nome": "Quantidade (2+ do mesmo produto)",
+     "tipo": "quantidade_por_produto",
+     "percentual": 12,
+     "ativa": true,
+     "condicao": {
+      "qtd_min_produto": 2
+     },
+     "validade": null
+    },
+    {
+     "id": "celebrate-skus",
+     "nome": "Mix (2+ produtos diferentes)",
+     "tipo": "minimo_skus",
+     "percentual": 10,
+     "ativa": true,
+     "condicao": {
+      "skus_min": 2
+     },
+     "validade": null
+    },
+    {
+     "id": "celebrate-regiao2",
+     "nome": "Região 2 (MG)",
+     "tipo": "regiao",
+     "percentual": 14,
+     "ativa": true,
+     "condicao": {
+      "regiao": "R2"
+     },
+     "validade": null
+    }
+   ],
+   "promocoes": [
+    {
+     "id": "celebrate-promo-1218",
+     "nome": "Promoção Celebrate",
+     "ativa": true,
+     "validade": {
+      "inicio": null,
+      "fim": "2026-12-18"
+     },
+     "substitui_politica": true,
+     "regras": [
+      {
+       "id": "celebrate-promo-comercial",
+       "nome": "Desconto comercial",
+       "tipo": "comercial",
+       "percentual": 10,
+       "ativa": true,
+       "condicao": {},
+       "validade": null,
+       "texto": "desconto comercial (todos os itens)"
+      },
+      {
+       "id": "celebrate-promo-qtd",
+       "nome": "Promoção: qualquer quantidade",
+       "tipo": "quantidade_por_produto",
+       "percentual": 12,
+       "ativa": true,
+       "condicao": {
+        "qtd_min_produto": 1
+       },
+       "validade": null,
+       "texto": "em qualquer quantidade"
+      },
+      {
+       "id": "celebrate-promo-skus",
+       "nome": "Promoção: qualquer mix",
+       "tipo": "minimo_skus",
+       "percentual": 20,
+       "ativa": true,
+       "condicao": {
+        "skus_min": 1
+       },
+       "validade": null,
+       "texto": "em qualquer pedido, com qualquer número de produtos"
+      },
+      {
+       "id": "celebrate-promo-regiao2",
+       "nome": "Região 2 (MG)",
+       "tipo": "regiao",
+       "percentual": 14,
+       "ativa": true,
+       "condicao": {
+        "regiao": "R2"
+       },
+       "validade": null,
+       "texto": "adicional, aplicado por último"
+      }
+     ],
+     "brindes": [
+      {
+       "compre": 5,
+       "leve": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roxtone",
+   "nome": "Roxtone",
+   "ativa": true,
+   "cor": "#E4002B",
+   "logo": "logos/roxtone.png",
+   "regras": [
+    {
+     "id": "roxtone-comercial",
+     "nome": "Desconto comercial",
+     "tipo": "comercial",
+     "percentual": 10,
+     "ativa": true,
+     "condicao": {},
+     "validade": null
+    },
+    {
+     "id": "roxtone-qtd",
+     "nome": "Quantidade (acima da embalagem)",
+     "tipo": "quantidade_por_produto",
+     "percentual": 12,
+     "ativa": true,
+     "condicao": {
+      "qtd_min_produto": 2,
+      "acima_embalagem": true
+     },
+     "validade": null
+    },
+    {
+     "id": "roxtone-skus",
+     "nome": "Mix (2+ produtos diferentes)",
+     "tipo": "minimo_skus",
+     "percentual": 10,
+     "ativa": true,
+     "condicao": {
+      "skus_min": 2
+     },
+     "validade": null
+    },
+    {
+     "id": "roxtone-regiao2",
+     "nome": "Região 2 (MG)",
+     "tipo": "regiao",
+     "percentual": 14,
+     "ativa": true,
+     "condicao": {
+      "regiao": "R2"
+     },
+     "validade": null
+    }
+   ]
+  }
+ ]
+}

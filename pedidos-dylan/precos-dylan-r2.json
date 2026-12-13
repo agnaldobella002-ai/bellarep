@@ -1,0 +1,934 @@
+{
+ "empresa": "dylan",
+ "regiao": "R2",
+ "fonte": "Tabela Dylan Dezembro 2026 - Regional 2",
+ "itens": [
+  {
+   "codigo": "DW-601 GUITAR",
+   "nome": "DW-601 GUITAR",
+   "descricao": "Sistema de Transmissão sem Fio UHF para Instrumentos Musicais, com 1 Receptor DW-601 Mini Sincronismo automático, Bateria Recarregável, e 1 Transmissor DW-601 Mini, Bateria Recarregável, 15 Canais. Certificado Anatel. Faixa de frequência 625 a 681 MHz. Distância de Transmissão de até 60m. Duração da bateria de 5 horas. Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dw-601-guitar.jpg",
+   "foto_grande": "fotos/grande/dw-601-guitar.jpg",
+   "preco": 269.0
+  },
+  {
+   "codigo": "DW-602/MINI",
+   "nome": "DW-602/MINI",
+   "descricao": "Sistema de Transmissão sem Fio Duplo UHF Plug & Play Multicanais, composto por 1 Receptor DW-602 Mini com Conexão P10, Display Digital, Duas Antenas e Bateria Recarregável, e 2 Bastões DW-602 Max Dinâmico Cardioide, com Multi Frequência (26 Canais cada Bastão), Display Digital, Indicador de Bateria e Funcionamento com Pilhas AA. Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dw-602-mini.jpg",
+   "foto_grande": "fotos/grande/dw-602-mini.jpg",
+   "preco": 297.0
+  },
+  {
+   "codigo": "DW-602/MAX",
+   "nome": "DW-602/MAX",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com 2 antenas fixas, 2 bastões transmissores com 26 canais cada e 1 fonte de alimentação 110/220v, acondicionados em maleta plástica. Certificado Anatel. Range de frequência 622 - 684 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dw-602-max.jpg",
+   "foto_grande": "fotos/grande/dw-602-max.jpg",
+   "preco": 336.0
+  },
+  {
+   "codigo": "DW-602 PROMAX",
+   "nome": "DW-602 PROMAX",
+   "descricao": "Sistema de Transmissão s/ Fio Duplo UHF, 1 Receptor DW-602 (Display Digital, Chave On/Off, Controle de Volume, Indicador de Sinal RF, Indicador de Pico de Áudio, Antenas Telescópicas, Saída Mix XLR/Balanceada e Entrada de Alimentação) e 2 Bastões DW-602i Dinâmico Cardioide (Multi Frequência, 26 Canais cada, Display Digital, Indicador de Bateria, Pilhas AA) Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dw-602-promax.jpg",
+   "foto_grande": "fotos/grande/dw-602-promax.jpg",
+   "preco": 375.0
+  },
+  {
+   "codigo": "DW-902 POWER",
+   "nome": "DW-902 POWER",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com 2 antenas fixas, 2 bastões transmissores com 100 canais cada e baterias de lithium recarregáveis e 1 fonte de alimentação 110/220v, acondicionados em maleta plástica. Modulação digital DQPSK, Certificado Anatel. Range de frequência 622 - 684 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dw-902-power.jpg",
+   "foto_grande": "fotos/grande/dw-902-power.jpg",
+   "preco": 646.0
+  },
+  {
+   "codigo": "DW-903 POWER",
+   "nome": "DW-903 POWER",
+   "descricao": "Sistema sem fio completo, composto por uma base receptora e um bodypack multifuncional, compatível com o headset DH-06 (condensador cardioide), microfone de lapela(condensador omnidirecional) e transmissor para instrumentos musicais. Certificado Anatel. Range de frequência 626 - 645,8 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dw-903-power.jpg",
+   "foto_grande": "fotos/grande/dw-903-power.jpg",
+   "preco": 557.0
+  },
+  {
+   "codigo": "DW-906 POWER",
+   "nome": "DW-906 POWER",
+   "descricao": "Sistema sem fio completo, composto por uma base receptora e dois bodypacks multifuncionais, compatíveis com o headset DH-06 (condensador cardioide), microfone de lapela (condensador omnidirecional) e transmissor para instrumentos musicais. Certificado Anatel. Range de frequência 626 - 645,8 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dw-906-power.jpg",
+   "foto_grande": "fotos/grande/dw-906-power.jpg",
+   "preco": 781.0
+  },
+  {
+   "codigo": "UDX-01 MULTI",
+   "nome": "UDX-01 MULTI",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com 1 antena fixa, 1 bastão transmissor com 30 canais e 1 fonte de alimentação 110/220v, acondicionados em maleta plástica, Certificado Anatel. Range de frequência 663,5 - 693,5 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/udx-01-multi.jpg",
+   "foto_grande": "fotos/grande/udx-01-multi.jpg",
+   "preco": 356.0
+  },
+  {
+   "codigo": "UDX-02 MULTI",
+   "nome": "UDX-02 MULTI",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com 2 antenas fixas, 2 bastões transmissores com 30 canais cada e 1 fonte de alimentação 110/220v, acondicionados em maleta plástica. Certificado anatel. Range de frequência 663,5 - 693,5 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/udx-02-multi.jpg",
+   "foto_grande": "fotos/grande/udx-02-multi.jpg",
+   "preco": 583.0
+  },
+  {
+   "codigo": "UDX-02 NEO",
+   "nome": "UDX-02 NEO",
+   "descricao": "Sistema de Transmissão sem Fio Duplo UHF, com 1 Receptor UDX-02 NEO (2 Entradas para Encaixe do Bastão, Controle de Volume, Indicador de Sinal RF, Saída Mix XLR/Balanceada) e Microfone UDX-02 NEO (Cápsula Dinâmica Cardioide Anti-Shock, Bateria Recarregável). Disponível em 2 Faixas de Frequência (500 e 600 MHz) Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/udx-02-neo.jpg",
+   "foto_grande": "fotos/grande/udx-02-neo.jpg",
+   "preco": 684.0
+  },
+  {
+   "codigo": "UDX-03 MULTI",
+   "nome": "UDX-03 MULTI",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com 1 antena fixa, 1 transmissor bodypack com 30 canais, 1 microfone de cabeça (headset), 1 microfone de lapela + cabo p/ instrumentos e 1 fonte de alimentação 110/220v, acondicionados em maleta plástica. Certificado anatel. Range de frequência 663,5 - 693,5 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/udx-03-multi.jpg",
+   "foto_grande": "fotos/grande/udx-03-multi.jpg",
+   "preco": 455.0
+  },
+  {
+   "codigo": "UDX-05 MULTI",
+   "nome": "UDX-05 MULTI",
+   "descricao": "Sistema de transmissão sem fio composto de 1 receptor com 2 antenas fixas, 1 bastão transmissor modelo UDX-02 + 1 Bodypack UDX-03, com 30 canais cada + headset + lapela + cabo p/ instrumento e 1 fonte de alimentação 110/220v, acondicionados em maleta plástica. Certificado Anatel. Range de frequência 663,5 - 693,5 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/udx-05-multi.jpg",
+   "foto_grande": "fotos/grande/udx-05-multi.jpg",
+   "preco": 809.0
+  },
+  {
+   "codigo": "UDX-06 MULTI",
+   "nome": "UDX-06 MULTI",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com duas antenas fixas, 2 transmissores bodypacks com 30 canais cada + 2 microfones de cabeça (headset), 2 microfones de lapela + 2 cabos p/instrumentos e 1 fonte de alimentação 110/220v, acondicionados em maleta plástica. Certificado Anatel. Range de frequência 663,5 - 693,5 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/udx-06-multi.jpg",
+   "foto_grande": "fotos/grande/udx-06-multi.jpg",
+   "preco": 841.0
+  },
+  {
+   "codigo": "UDX-33 GS",
+   "nome": "UDX-33 GS",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com duas antenas fixas, 2 bases transmissoras com 30 canais cada + 2 microfones gooseneck DG-11 e 1 fonte de alimentação 110/220v, acondicionados em maleta plástica. Certificado Anatel. Range de frequência 663,5 - 693,5 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/udx-33-gs.jpg",
+   "foto_grande": "fotos/grande/udx-33-gs.jpg",
+   "preco": 964.0
+  },
+  {
+   "codigo": "CÁPSULA MIAMI S8",
+   "nome": "CÁPSULA MIAMI S8",
+   "descricao": "Cápsula Dinâmica Supercardioide, com Alta Rejeição a Ruídos Externos e de Manuseio, Resposta de Frequência de Alta Fidelidade (80Hz a 15KHz), Compatível com QS-8, QS-10 e GX-1, entre Outras Marcas. Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/c-psula-miami-s8.jpg",
+   "foto_grande": "fotos/grande/c-psula-miami-s8.jpg",
+   "preco": 764.0
+  },
+  {
+   "codigo": "CÁPSULA MIAMI S10",
+   "nome": "CÁPSULA MIAMI S10",
+   "descricao": "Cápsula Dinâmica Supercardioide, com Alta Rejeição a Ruídos Externos e de Manuseio, Resposta de Frequência de Alta Fidelidade (80Hz a 15KHz), Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/c-psula-miami-s10.jpg",
+   "foto_grande": "fotos/grande/c-psula-miami-s10.jpg",
+   "preco": 1449.0
+  },
+  {
+   "codigo": "QS-3 GUITAR",
+   "nome": "QS-3 GUITAR",
+   "descricao": "O Sistema de Transmissão Sem Fio para Instrumentos QS-3 Guitar é composto por Receptor com Sincronismo via Infravermelho e Antenas True Diversity, Garantindo Maior Estabilidade na Transmissão, Display Digital Multifuncional e Baterias Recarregáveis. O Transmissor Bodypack, Construído em Alumínio Reforçado, Conta com Controle de Ganho, 6 Presets de EQ, Função Mute e Controle de RF High e Low. 150 Canais e Cabo Adaptador para Instrumentos Musicais. Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/qs-3-guitar.jpg",
+   "foto_grande": "fotos/grande/qs-3-guitar.jpg",
+   "preco": 995.0
+  },
+  {
+   "codigo": "QS-3",
+   "nome": "QS-3",
+   "descricao": "Sistema de transmissão sem fio UHF com 1 receptor com 1 antena BNC, display LCD, 150 canais, 1 Bodypack com bateria recarregável e Preset com configurações para Lapela, Headset (inclusos no kit) e também para Instrumentos, 1 fonte de alimentação 110/220v, acondicionados em maleta plástica. Certificado Anatel. Range de frequência 540 - 580 MHz | 635 - 694 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/qs-3.jpg",
+   "foto_grande": "fotos/grande/qs-3.jpg",
+   "preco": 1206.0
+  },
+  {
+   "codigo": "QS-5",
+   "nome": "QS-5",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com 2 antenas BNC, 2 bastões transmissores com 6 presets de equalização, atenuador de ganho, mute, display LCD, 150 canais cada e baterias recarregáveis e 1 fonte de alimentação 110/220v, acondicionados em maleta plástica. Certificado Anatel. Range de frequência 540 - 580 MHz | 635 - 694 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/qs-5.jpg",
+   "foto_grande": "fotos/grande/qs-5.jpg",
+   "preco": 1540.0
+  },
+  {
+   "codigo": "QS-6",
+   "nome": "QS-6",
+   "descricao": "Sistema de Transmissão sem Fio, com 1 Receptor QS-6 (Escaneamento Automático, Pareamento por Infravermelho, Display Multifuncional, 150 Canais), 2 Transmissores Bodypack (Alumínio, Mini XLR, EQ 6 Presets, Controle de Ganho e RF, Bateria Recarregável), 2 Microfones Lapela Omnidirecional e Microfone Headset Cardioide. Disponível em 2 Faixas de Frequência (500 e 600 MHz) Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/qs-6.jpg",
+   "foto_grande": "fotos/grande/qs-6.jpg",
+   "preco": 1597.0
+  },
+  {
+   "codigo": "QS-8 TALKBACK",
+   "nome": "QS-8 TALKBACK",
+   "descricao": "Sistema de Transmissão sem Fio UHF Profissional, composto por 1 Receptor com 2 Antenas BNC e Sistema True Diversity, 1 Bastão Transmissor com 480 canais, Cápsula Miami S8 Supercardioide, Atenuador de Ganho, 6 Presets de EQ e Saída Talkback Balanceada, 1 Fonte de Alimentação Bivolt (110/220V) com Case. Certificado Anatel. Largura de banda de 60 MHz. Range de frequência 470 a 530 MHz ou 610 a 670 MHz (vendidos separadamente) Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/qs-8-talkback.jpg",
+   "foto_grande": "fotos/grande/qs-8-talkback.jpg",
+   "preco": 2026.0
+  },
+  {
+   "codigo": "QS-9",
+   "nome": "QS-9",
+   "descricao": "Sistema de Transmissão sem Fio Duplo UHF, com 1 Receptor QS-9 (Base Receptora Dupla, Sistema True Diversity, Faixa de Frequência de 60 MHz, 200 Canais com Sincronismo Automático via Infravermelho) e Microfone QS-9 (Design Exclusivo Dylan, Construído em Alumínio, Cápsula Dinâmica Cardioide de Alta Qualidade) Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/qs-9.jpg",
+   "foto_grande": "fotos/grande/qs-9.jpg",
+   "preco": 2482.0
+  },
+  {
+   "codigo": "QS10/M1",
+   "nome": "QS10/M1",
+   "descricao": "Sistema de transmissão sem fio UHF true diversity composto de 1 receptor com 2 antenas BNC,1 bastão transmissor com 100 canais 1 fonte de Alimentação 110/220v acondicionados em maleta plástica. Certificado Anatel. Range de frequência 538 - 558 MHz | 645 - 665 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/qs10-m1.jpg",
+   "foto_grande": "fotos/grande/qs10-m1.jpg",
+   "preco": 2015.0
+  },
+  {
+   "codigo": "QS10/M2",
+   "nome": "QS10/M2",
+   "descricao": "Sistema de transmissão sem fio UHF true diversity composto de 1 receptor com 4 antenas BNC, 2 bastões receptores com 100 canais cada e 1 fonte de Alimentação 110/220v acondicionados em maleta plástica. Certificado Anatel. Range de frequência 513 - 558 MHz | 615 - 665 MHz Caixa com 3 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/qs10-m2.jpg",
+   "foto_grande": "fotos/grande/qs10-m2.jpg",
+   "preco": 3436.0
+  },
+  {
+   "codigo": "GX-1",
+   "nome": "GX-1",
+   "descricao": "Sistema de transmissão sem fio UHF true diversity composto de 1 receptor 2 antenas BNC, 1 bastão transmissor com 200 canais, 1 cápsula dinâmica cardióide, 1 cápsula condenser cardioide e 1 fonte de Alimentação 110/220v acondicionados em maleta plástica. Certificado Anatel. Range de frequência 540 - 580 MHz | 640 - 670 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/gx-1.jpg",
+   "foto_grande": "fotos/grande/gx-1.jpg",
+   "preco": 3922.0
+  },
+  {
+   "codigo": "D-8000",
+   "nome": "D-8000",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com 2 antenas BNC, 2 bastões transmissores com 100 canais cada e 1 fonte de Alimentação 110/220v, acondicionados em maleta plástica. Certificado Anatel. Range de frequência 530 a 580 MHz | 640 a 690 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/d-8000.jpg",
+   "foto_grande": "fotos/grande/d-8000.jpg",
+   "preco": 1184.0
+  },
+  {
+   "codigo": "D-8500",
+   "nome": "D-8500",
+   "descricao": "Sistema de transmissão sem fio UHF true diversity composto de 1 receptor com 4 antenas, 2 bastões transmissores com 100 canais cada e 1 fonte de alimentação 110/220v, acondicionados em maleta plástica. Certificado Anatel, Range de frequência 530 a 580 MHz | 615 a 665 MHz Caixa com 3 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/d-8500.jpg",
+   "foto_grande": "fotos/grande/d-8500.jpg",
+   "preco": 2287.0
+  },
+  {
+   "codigo": "D-9000S POWER",
+   "nome": "D-9000S POWER",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com 2 antenas BNC, 2 bastões transmissores com 100 canais cada e atenuador de ganho de -10 dB, 4 baterias de lithium tamanho AA, um carregador e 1 fonte de Alimentação 110/220v, acondicionados em maleta plástica. Certificado Anatel. Range de frequência 530 a 580 MHz | 640 a 690 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/d-9000s-power.jpg",
+   "foto_grande": "fotos/grande/d-9000s-power.jpg",
+   "preco": 1727.0
+  },
+  {
+   "codigo": "D-9001S",
+   "nome": "D-9001S",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com 2 antenas BNC, 1 bastão transmissor com 100 canais e atenuador de ganho de -10 dB e 1 fonte de Alimentação 110/220v acondicionados em maleta plástica. Certificado Anatel. Range de frequência 530 a 580 MHz | 640 a 690 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/d-9001s.jpg",
+   "foto_grande": "fotos/grande/d-9001s.jpg",
+   "preco": 857.0
+  },
+  {
+   "codigo": "D-9001S TB",
+   "nome": "D-9001S TB",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com 2 antenas BNC, 1 bastão transmissor com 100 canais, atenuador de ganho de -10 dB e botão \"talkback” e 1 fonte de Alimentação 110/220v acondicionados em maleta plástica. Certificado Anatel. Range de frequência 530 a 580 MHz | 640 a 690 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/d-9001s-tb.jpg",
+   "foto_grande": "fotos/grande/d-9001s-tb.jpg",
+   "preco": 1186.0
+  },
+  {
+   "codigo": "D-9003S",
+   "nome": "D-9003S",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com 2 antenas BNC, 1 transmissor bodypack com 100 canais, um headset + 1 fonte de alimentação 110/220v, acondicionados em maleta plástica. Certificado Anatel. Range de frequência 530 a 580 MHz | 640 a 690 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/d-9003s.jpg",
+   "foto_grande": "fotos/grande/d-9003s.jpg",
+   "preco": 1266.0
+  },
+  {
+   "codigo": "D-9005S",
+   "nome": "D-9005S",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com 2 antenas BNC, 1 bastão transmissor com atenuador de ganho de -10 dB + 1 bodypack transmissor ambos com 100 canais + headset e 1 fonte de Alimentação 110/220v acondicionados em maleta plástica. Certificado Anatel. Range de frequência 530 a 580 MHz | 640 a 690 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/d-9005s.jpg",
+   "foto_grande": "fotos/grande/d-9005s.jpg",
+   "preco": 1410.0
+  },
+  {
+   "codigo": "D-9006S",
+   "nome": "D-9006S",
+   "descricao": "Sistema de transmissão sem fio UHF composto de 1 receptor com 2 antenas BNC, 2 bodypacks transmissores com 100 canais cada + 2 headsets e 1 fonte de Alimentação 110/220v acondicionados em maleta plástica. Certificado Anatel. Range de frequência 530 a 580 MHz | 640 a 690 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/d-9006s.jpg",
+   "foto_grande": "fotos/grande/d-9006s.jpg",
+   "preco": 1506.0
+  },
+  {
+   "codigo": "D-9500",
+   "nome": "D-9500",
+   "descricao": "Sistema de transmissão sem fio UHF true diversity composto de 1 receptor padrão rack com 4 antenas BNC, 2 bastões transmissores com 100 canais cada e 1 fonte de alimentação 110/220v, acondicionados em maleta plástica. Certificado Anatel. Range de frequência 640 - 664 MHz Caixa com 3 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/d-9500.jpg",
+   "foto_grande": "fotos/grande/d-9500.jpg",
+   "preco": 2392.0
+  },
+  {
+   "codigo": "D-9501",
+   "nome": "D-9501",
+   "descricao": "Sistema de transmissão sem fio UHF true diversity composto de 1 receptor padrão rack com 2 antenas BNC, 1 bastão transmissor com 100 canais e 1 fonte de alimentação 110/220v, acondicionados em maleta plástica. Certificado Anatel. Range de frequência 640 - 664 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/d-9501.jpg",
+   "foto_grande": "fotos/grande/d-9501.jpg",
+   "preco": 1177.0
+  },
+  {
+   "codigo": "DSM-300",
+   "nome": "DSM-300",
+   "descricao": "Sistema de monitoramento de palco sem fio c/2 bodypacks + 2 fones + 1 fonte de Alimentação 110/220v acondicionados em maleta plástica. Certificado Anatel. Range de frequência 530 a 580 MHz | 630 a 680 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dsm-300.jpg",
+   "foto_grande": "fotos/grande/dsm-300.jpg",
+   "preco": 1338.0
+  },
+  {
+   "codigo": "DSM-301",
+   "nome": "DSM-301",
+   "descricao": "Sistema de monitoramento de palco sem fio c/1 bodypack + 1 fone + 1 fonte de Alimentação 110/220v acondicionados em maleta plástica. Certificado Anatel. Range de frequência 530 a 580 MHz | 630 a 680 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dsm-301.jpg",
+   "foto_grande": "fotos/grande/dsm-301.jpg",
+   "preco": 913.0
+  },
+  {
+   "codigo": "DSM-600 SUPER STEREO",
+   "nome": "DSM-600 SUPER STEREO",
+   "descricao": "Sistema de monitoramento de palco sem fio c/2 bodypacks + 2 fones + 1 fonte de Alimentação 110/220v acondicionados em maleta plástica. Certificado Anatel. Range de frequência 555 a 580 MHz | 645 — 670 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dsm-600-super-stereo.jpg",
+   "foto_grande": "fotos/grande/dsm-600-super-stereo.jpg",
+   "preco": 2502.0
+  },
+  {
+   "codigo": "DSM-601 SUPER STEREO",
+   "nome": "DSM-601 SUPER STEREO",
+   "descricao": "Sistema de monitoramento de palco sem fio c/1 bodypack + fone + 1 fonte de alimentação 110/220v acondicionados em maleta plástica. Certificado Anatel. Range de frequência 555 a 580 MHz | 645 - 670 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dsm-601-super-stereo.jpg",
+   "foto_grande": "fotos/grande/dsm-601-super-stereo.jpg",
+   "preco": 1483.0
+  },
+  {
+   "codigo": "DSM-900 SUPER STEREO",
+   "nome": "DSM-900 SUPER STEREO",
+   "descricao": "Sistema de monitoramento de palco sem fio c/2 bodypacks + 2 fones + 1 fonte de Alimentação 110/220v acondicionados em maleta plástica. Certificado Anatel. Range de frequência 537 - 561,75 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dsm-900-super-stereo.jpg",
+   "foto_grande": "fotos/grande/dsm-900-super-stereo.jpg",
+   "preco": 3471.0
+  },
+  {
+   "codigo": "DSM-901 SUPER STEREO",
+   "nome": "DSM-901 SUPER STEREO",
+   "descricao": "Sistema de monitoramento de palco sem fio c/1 bodypack + 1 fone + 1 fonte de Alimentação 110/220v acondicionados em maleta plástica. Certificado Anatel. Range de frequência 537 - 561,75 MHz Caixa com 5 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dsm-901-super-stereo.jpg",
+   "foto_grande": "fotos/grande/dsm-901-super-stereo.jpg",
+   "preco": 2555.0
+  },
+  {
+   "codigo": "DA-400",
+   "nome": "DA-400",
+   "descricao": "Distribuidor de antenas para monitores sem fio com 4 entradas. Caixa com 2 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/da-400.jpg",
+   "foto_grande": "fotos/grande/da-400.jpg",
+   "preco": 1765.0
+  },
+  {
+   "codigo": "DA-800A",
+   "nome": "DA-800A",
+   "descricao": "Distribuidor de antenas com 8 entradas. Caixa com 2 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/da-800a.jpg",
+   "foto_grande": "fotos/grande/da-800a.jpg",
+   "preco": 2310.0
+  },
+  {
+   "codigo": "DA-840",
+   "nome": "DA-840",
+   "descricao": "Distribuidor de antenas passivo com 8 entradas. Caixa com 2 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/da-840.jpg",
+   "foto_grande": "fotos/grande/da-840.jpg",
+   "preco": 1765.0
+  },
+  {
+   "codigo": "SMD-100",
+   "nome": "SMD-100",
+   "descricao": "Microfone dinâmico cardioide com cabo. Caixa com 30 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/smd-100.jpg",
+   "foto_grande": "fotos/grande/smd-100.jpg",
+   "preco": 65.0
+  },
+  {
+   "codigo": "SMD-57",
+   "nome": "SMD-57",
+   "descricao": "Microfone dinâmico cardioide com cabo. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/smd-57.jpg",
+   "foto_grande": "fotos/grande/smd-57.jpg",
+   "preco": 100.0
+  },
+  {
+   "codigo": "SMD-58 PLUS",
+   "nome": "SMD-58 PLUS",
+   "descricao": "Microfone dinâmico cardioide com cabo. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/smd-58-plus.jpg",
+   "foto_grande": "fotos/grande/smd-58-plus.jpg",
+   "preco": 100.0
+  },
+  {
+   "codigo": "DLS-8 CHAMPANHE",
+   "nome": "DLS-8 CHAMPANHE",
+   "descricao": "Microfone dinâmico cardioide com cabo. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dls-8-champanhe.jpg",
+   "foto_grande": "fotos/grande/dls-8-champanhe.jpg",
+   "preco": 139.0
+  },
+  {
+   "codigo": "DLS-8 PRETO",
+   "nome": "DLS-8 PRETO",
+   "descricao": "Microfone dinâmico cardioide com cabo. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dls-8-preto.jpg",
+   "foto_grande": "fotos/grande/dls-8-preto.jpg",
+   "preco": 139.0
+  },
+  {
+   "codigo": "DLS-9",
+   "nome": "DLS-9",
+   "descricao": "Microfone dinâmico super cardioide com case. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dls-9.jpg",
+   "foto_grande": "fotos/grande/dls-9.jpg",
+   "preco": 230.0
+  },
+  {
+   "codigo": "DLS-10 PLUS",
+   "nome": "DLS-10 PLUS",
+   "descricao": "Microfone dinâmico super cardioide com case. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dls-10-plus.jpg",
+   "foto_grande": "fotos/grande/dls-10-plus.jpg",
+   "preco": 259.0
+  },
+  {
+   "codigo": "DG-10",
+   "nome": "DG-10",
+   "descricao": "Gooseneck. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dg-10.jpg",
+   "foto_grande": "fotos/grande/dg-10.jpg",
+   "preco": 97.0
+  },
+  {
+   "codigo": "DG-50",
+   "nome": "DG-50",
+   "descricao": "Gooseneck. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dg-50.jpg",
+   "foto_grande": "fotos/grande/dg-50.jpg",
+   "preco": 245.0
+  },
+  {
+   "codigo": "DG-86 BRANCO",
+   "nome": "DG-86 BRANCO",
+   "descricao": "Gooseneck. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dg-86-branco.jpg",
+   "foto_grande": "fotos/grande/dg-86-branco.jpg",
+   "preco": 309.0
+  },
+  {
+   "codigo": "DG-86 PRETO",
+   "nome": "DG-86 PRETO",
+   "descricao": "Gooseneck. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dg-86-preto.jpg",
+   "foto_grande": "fotos/grande/dg-86-preto.jpg",
+   "preco": 309.0
+  },
+  {
+   "codigo": "DG-90",
+   "nome": "DG-90",
+   "descricao": "Gooseneck. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dg-90.jpg",
+   "foto_grande": "fotos/grande/dg-90.jpg",
+   "preco": 441.0
+  },
+  {
+   "codigo": "BASIC DRUM",
+   "nome": "BASIC DRUM",
+   "descricao": "Kit pra bateria com 7 peças. Caixa com 2 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/basic-drum.jpg",
+   "foto_grande": "fotos/grande/basic-drum.jpg",
+   "preco": 703.0
+  },
+  {
+   "codigo": "DD-7",
+   "nome": "DD-7",
+   "descricao": "Kit pra bateria com 7 peças. Caixa com 2 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dd-7.jpg",
+   "foto_grande": "fotos/grande/dd-7.jpg",
+   "preco": 1049.0
+  },
+  {
+   "codigo": "DD-9",
+   "nome": "DD-9",
+   "descricao": "Kit pra bateria com 9 peças. Caixa com 2 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dd-9.jpg",
+   "foto_grande": "fotos/grande/dd-9.jpg",
+   "preco": 1271.0
+  },
+  {
+   "codigo": "DDX-7000",
+   "nome": "DDX-7000",
+   "descricao": "Kit pra bateria premium com 7 peças. Caixa com 2 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/ddx-7000.jpg",
+   "foto_grande": "fotos/grande/ddx-7000.jpg",
+   "preco": 1956.0
+  },
+  {
+   "codigo": "DD-1",
+   "nome": "DD-1",
+   "descricao": "Microfone para bumbo dinâmico cardioide. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dd-1.jpg",
+   "foto_grande": "fotos/grande/dd-1.jpg",
+   "preco": 216.0
+  },
+  {
+   "codigo": "DD-2",
+   "nome": "DD-2",
+   "descricao": "Microfone condenser overhead. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dd-2.jpg",
+   "foto_grande": "fotos/grande/dd-2.jpg",
+   "preco": 275.0
+  },
+  {
+   "codigo": "DL-400",
+   "nome": "DL-400",
+   "descricao": "Fone de ouvido compacto pra palco. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dl-400.jpg",
+   "foto_grande": "fotos/grande/dl-400.jpg",
+   "preco": 177.0
+  },
+  {
+   "codigo": "DL-640",
+   "nome": "DL-640",
+   "descricao": "Fone de ouvido. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dl-640.jpg",
+   "foto_grande": "fotos/grande/dl-640.jpg",
+   "preco": 192.0
+  },
+  {
+   "codigo": "DL-700 BT",
+   "nome": "DL-700 BT",
+   "descricao": "Fone de ouvido sem fio Bluetooth com cancelamento de ruído. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dl-700-bt.jpg",
+   "foto_grande": "fotos/grande/dl-700-bt.jpg",
+   "preco": 280.0
+  },
+  {
+   "codigo": "DL-840",
+   "nome": "DL-840",
+   "descricao": "Fone de ouvido. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dl-840.jpg",
+   "foto_grande": "fotos/grande/dl-840.jpg",
+   "preco": 293.0
+  },
+  {
+   "codigo": "DH-44",
+   "nome": "DH-44",
+   "descricao": "Microfone headset dinâmico cardioide. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dh-44.jpg",
+   "foto_grande": "fotos/grande/dh-44.jpg",
+   "preco": 334.0
+  },
+  {
+   "codigo": "DH-55",
+   "nome": "DH-55",
+   "descricao": "Microfone headset condenser direcional com 3 plugs. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dh-55.jpg",
+   "foto_grande": "fotos/grande/dh-55.jpg",
+   "preco": 518.0
+  },
+  {
+   "codigo": "DH-77",
+   "nome": "DH-77",
+   "descricao": "Microfone headset condenser omnidirecional. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dh-77.jpg",
+   "foto_grande": "fotos/grande/dh-77.jpg",
+   "preco": 807.0
+  },
+  {
+   "codigo": "DH-88",
+   "nome": "DH-88",
+   "descricao": "Microfone headset condenser direcional. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dh-88.jpg",
+   "foto_grande": "fotos/grande/dh-88.jpg",
+   "preco": 942.0
+  },
+  {
+   "codigo": "DE-115",
+   "nome": "DE-115",
+   "descricao": "Earphone 1 drive por lado cabo fixo. Caixa com 20 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/de-115.jpg",
+   "foto_grande": "fotos/grande/de-115.jpg",
+   "preco": 54.0
+  },
+  {
+   "codigo": "DE-215",
+   "nome": "DE-215",
+   "descricao": "Earphone 1 drive por lado. Caixa com 20 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/de-215.jpg",
+   "foto_grande": "fotos/grande/de-215.jpg",
+   "preco": 99.0
+  },
+  {
+   "codigo": "DE-225 BRANCO",
+   "nome": "DE-225 BRANCO",
+   "descricao": "Earphone 2 drives por lado. Caixa com 20 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/de-225-branco.jpg",
+   "foto_grande": "fotos/grande/de-225-branco.jpg",
+   "preco": 118.0
+  },
+  {
+   "codigo": "DE-225 PRETO",
+   "nome": "DE-225 PRETO",
+   "descricao": "Earphone 2 drives por lado. Caixa com 20 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/de-225-preto.jpg",
+   "foto_grande": "fotos/grande/de-225-preto.jpg",
+   "preco": 118.0
+  },
+  {
+   "codigo": "DE-515 PRATA",
+   "nome": "DE-515 PRATA",
+   "descricao": "Earphone 1 driver double dynamic magnetic por lado. Caixa com 20 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/de-515-prata.jpg",
+   "foto_grande": "fotos/grande/de-515-prata.jpg",
+   "preco": 144.0
+  },
+  {
+   "codigo": "DE-515 PRETO",
+   "nome": "DE-515 PRETO",
+   "descricao": "Earphone 1 driver double dynamic magnetic por lado. Caixa com 20 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/de-515-preto.jpg",
+   "foto_grande": "fotos/grande/de-515-preto.jpg",
+   "preco": 144.0
+  },
+  {
+   "codigo": "DE-635",
+   "nome": "DE-635",
+   "descricao": "Earphone 3 drives por lado. Caixa com 20 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/de-635.jpg",
+   "foto_grande": "fotos/grande/de-635.jpg",
+   "preco": 301.0
+  },
+  {
+   "codigo": "DE-845",
+   "nome": "DE-845",
+   "descricao": "Earphone 4 drives por lado. Caixa com 20 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/de-845.jpg",
+   "foto_grande": "fotos/grande/de-845.jpg",
+   "preco": 470.0
+  },
+  {
+   "codigo": "DM-5",
+   "nome": "DM-5",
+   "descricao": "Microfone podcast dinâmico cardioide. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dm-5.jpg",
+   "foto_grande": "fotos/grande/dm-5.jpg",
+   "preco": 402.0
+  },
+  {
+   "codigo": "DM-7",
+   "nome": "DM-7",
+   "descricao": "Microfone podcast dinâmico cardioide com pré-acionado via Phantom Power. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dm-7.jpg",
+   "foto_grande": "fotos/grande/dm-7.jpg",
+   "preco": 849.0
+  },
+  {
+   "codigo": "DM-8",
+   "nome": "DM-8",
+   "descricao": "Microfone podcast dinâmico cardioide + cabo USB C para uso com app iOS + Android. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/dm-8.jpg",
+   "foto_grande": "fotos/grande/dm-8.jpg",
+   "preco": 1233.0
+  },
+  {
+   "codigo": "DS-81 SHOTGUN",
+   "nome": "DS-81 SHOTGUN",
+   "descricao": "Microfone shotgun. Caixa com 10 peças",
+   "marca": "DYLAN",
+   "foto": "fotos/ds-81-shotgun.jpg",
+   "foto_grande": "fotos/grande/ds-81-shotgun.jpg",
+   "preco": 251.0
+  },
+  {
+   "codigo": "ACD-340",
+   "nome": "ACD-340",
+   "descricao": "Cachimbo para microfone",
+   "marca": "DYLAN",
+   "foto": "fotos/acd-340.jpg",
+   "foto_grande": "fotos/grande/acd-340.jpg",
+   "preco": 18.0
+  },
+  {
+   "codigo": "BATCOP-1",
+   "nome": "BATCOP-1",
+   "descricao": "Copinho para pilhas, microfone UDX",
+   "marca": "DYLAN",
+   "foto": "fotos/batcop-1.jpg",
+   "foto_grande": "fotos/grande/batcop-1.jpg",
+   "preco": 8.0
+  },
+  {
+   "codigo": "BATCOP-2",
+   "nome": "BATCOP-2",
+   "descricao": "Copinho para pilhas, microfone DW-602",
+   "marca": "DYLAN",
+   "foto": "fotos/batcop-2.jpg",
+   "foto_grande": "fotos/grande/batcop-2.jpg",
+   "preco": 7.0
+  },
+  {
+   "codigo": "CAP-602",
+   "nome": "CAP-602",
+   "descricao": "Cápsula para microfone DW-602 MAX",
+   "marca": "DYLAN",
+   "foto": "fotos/cap-602.jpg",
+   "foto_grande": "fotos/grande/cap-602.jpg",
+   "preco": 16.0
+  },
+  {
+   "codigo": "CAP-602BK",
+   "nome": "CAP-602BK",
+   "descricao": "Combo (cápsula + globo). Cápsula preta para microfone UDX-01 e 02",
+   "marca": "DYLAN",
+   "foto": "fotos/cap-602bk.jpg",
+   "foto_grande": "fotos/grande/cap-602bk.jpg",
+   "preco": 40.0
+  },
+  {
+   "codigo": "CAP-902",
+   "nome": "CAP-902",
+   "descricao": "Cápsula para microfone DW-902 POWER",
+   "marca": "DYLAN",
+   "foto": "fotos/cap-902.jpg",
+   "foto_grande": "fotos/grande/cap-902.jpg",
+   "preco": 30.0
+  },
+  {
+   "codigo": "CAP-9500B",
+   "nome": "CAP-9500B",
+   "descricao": "Cápsula para microfone D-9500",
+   "marca": "DYLAN",
+   "foto": "fotos/cap-9500b.jpg",
+   "foto_grande": "fotos/grande/cap-9500b.jpg",
+   "preco": 48.0
+  },
+  {
+   "codigo": "DH-03",
+   "nome": "DH-03",
+   "descricao": "Microfone headset, linhas UDX e D",
+   "marca": "DYLAN",
+   "foto": "fotos/dh-03.jpg",
+   "foto_grande": "fotos/grande/dh-03.jpg",
+   "preco": 45.0
+  },
+  {
+   "codigo": "DLP-03",
+   "nome": "DLP-03",
+   "descricao": "Microfone lapela, linhas UDX e D",
+   "marca": "DYLAN",
+   "foto": "fotos/dlp-03.jpg",
+   "foto_grande": "fotos/grande/dlp-03.jpg",
+   "preco": 44.0
+  },
+  {
+   "codigo": "FP-100",
+   "nome": "FP-100",
+   "descricao": "Fonte de alimentação DW-602-UDX",
+   "marca": "DYLAN",
+   "foto": "fotos/fp-100.jpg",
+   "foto_grande": "fotos/grande/fp-100.jpg",
+   "preco": 26.0
+  },
+  {
+   "codigo": "FP-101",
+   "nome": "FP-101",
+   "descricao": "Fonte de alimentação D-9500",
+   "marca": "DYLAN",
+   "foto": "fotos/fp-101.jpg",
+   "foto_grande": "fotos/grande/fp-101.jpg",
+   "preco": 36.0
+  },
+  {
+   "codigo": "FP-102",
+   "nome": "FP-102",
+   "descricao": "Fonte de alimentação DW-902",
+   "marca": "DYLAN",
+   "foto": "fotos/fp-102.jpg",
+   "foto_grande": "fotos/grande/fp-102.jpg",
+   "preco": 39.0
+  },
+  {
+   "codigo": "GB-8S",
+   "nome": "GB-8S",
+   "descricao": "Globo para microfone DLS-8",
+   "marca": "DYLAN",
+   "foto": "fotos/gb-8s.jpg",
+   "foto_grande": "fotos/grande/gb-8s.jpg",
+   "preco": 21.0
+  },
+  {
+   "codigo": "GB-9",
+   "nome": "GB-9",
+   "descricao": "Globo para microfone DLS-9",
+   "marca": "DYLAN",
+   "foto": "fotos/gb-9.jpg",
+   "foto_grande": "fotos/grande/gb-9.jpg",
+   "preco": 21.0
+  },
+  {
+   "codigo": "GB-602",
+   "nome": "GB-602",
+   "descricao": "Globo prateado para microfone DW-602 MAX",
+   "marca": "DYLAN",
+   "foto": "fotos/gb-602.jpg",
+   "foto_grande": "fotos/grande/gb-602.jpg",
+   "preco": 15.0
+  },
+  {
+   "codigo": "GB-902",
+   "nome": "GB-902",
+   "descricao": "Globo para microfone DW-902 POWER",
+   "marca": "DYLAN",
+   "foto": "fotos/gb-902.jpg",
+   "foto_grande": "fotos/grande/gb-902.jpg",
+   "preco": 22.0
+  },
+  {
+   "codigo": "GB-9500",
+   "nome": "GB-9500",
+   "descricao": "Globo para microfone D-9500",
+   "marca": "DYLAN",
+   "foto": "fotos/gb-9500.jpg",
+   "foto_grande": "fotos/grande/gb-9500.jpg",
+   "preco": 34.0
+  },
+  {
+   "codigo": "GB-58",
+   "nome": "GB-58",
+   "descricao": "Globo para microfone SMD-58 PLUS",
+   "marca": "DYLAN",
+   "foto": "fotos/gb-58.jpg",
+   "foto_grande": "fotos/grande/gb-58.jpg",
+   "preco": 24.0
+  },
+  {
+   "codigo": "GB-8000S",
+   "nome": "GB-8000S",
+   "descricao": "Globo para microfone D-8000",
+   "marca": "DYLAN",
+   "foto": "fotos/gb-8000s.jpg",
+   "foto_grande": "fotos/grande/gb-8000s.jpg",
+   "preco": 52.0
+  },
+  {
+   "codigo": "GB-9000S",
+   "nome": "GB-9000S",
+   "descricao": "Globo para microfone D-9000",
+   "marca": "DYLAN",
+   "foto": "fotos/gb-9000s.jpg",
+   "foto_grande": "fotos/grande/gb-9000s.jpg",
+   "preco": 71.0
+  },
+  {
+   "codigo": "CAP-DLS8",
+   "nome": "CAP-DLS8",
+   "descricao": "Cápsula para microfone DLS-8",
+   "marca": "DYLAN",
+   "foto": "fotos/cap-dls8.jpg",
+   "foto_grande": "fotos/grande/cap-dls8.jpg",
+   "preco": 34.0
+  }
+ ]
+}

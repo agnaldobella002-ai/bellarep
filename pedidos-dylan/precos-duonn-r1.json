@@ -1,0 +1,115 @@
+{
+ "empresa": "duonn",
+ "regiao": "R1",
+ "fonte": "TABELA DUONN - Regional 1 - NOV 2026 (versão II, atual 05.11.2026)",
+ "itens": [
+  {
+   "codigo": "ATRIUM 12",
+   "nome": "ATRIUM 12",
+   "descricao": "Console com 12 entradas e 6 auxiliares dual track LR",
+   "marca": "DUONN",
+   "foto": "fotos/atrium-12.jpg",
+   "preco": 3759.0,
+   "foto_grande": "fotos/grande/atrium-12.jpg"
+  },
+  {
+   "codigo": "ATRIUM 20",
+   "nome": "ATRIUM 20",
+   "descricao": "Console com 20 entradas e 8 auxiliares com gravação multipistas",
+   "marca": "DUONN",
+   "foto": "fotos/atrium-20.jpg",
+   "preco": 5537.0,
+   "foto_grande": "fotos/grande/atrium-20.jpg"
+  },
+  {
+   "codigo": "ATRIUM 32",
+   "nome": "ATRIUM 32",
+   "descricao": "28 entradas combos pré-amplificadas + 4 entradas P10, 14 saídas auxiliares",
+   "marca": "DUONN",
+   "foto": "fotos/atrium-32.jpg",
+   "preco": 10342.0,
+   "foto_grande": "fotos/grande/atrium-32.jpg"
+  },
+  {
+   "codigo": "LIVEBAND 16",
+   "nome": "LIVEBAND 16",
+   "descricao": "Mesa digital com 12 pré-amplificadores, 2 canais de linha estéreo, saídas XLR, análise de áudio em tempo real, gravação multi-pista via USB e controle remoto via dispositivos móveis ou computadores. Possui funções como maximizer, phantom power e fonte de alimentação full range",
+   "marca": "DUONN",
+   "foto": "fotos/liveband-16.jpg",
+   "preco": 3660.0,
+   "foto_grande": "fotos/grande/liveband-16.jpg"
+  },
+  {
+   "codigo": "AXIOS 12",
+   "nome": "AXIOS 12",
+   "descricao": "Rack 12 entradas e 8 saídas auxiliares, saída USB 12C multipistas",
+   "marca": "DUONN",
+   "foto": "fotos/axios-12.jpg",
+   "preco": 2577.0,
+   "foto_grande": "fotos/grande/axios-12.jpg"
+  },
+  {
+   "codigo": "AXIOS 16",
+   "nome": "AXIOS 16",
+   "descricao": "Rack 16 entradas e 8 saídas auxiliares, saída USB 16C multipistas",
+   "marca": "DUONN",
+   "foto": "fotos/axios-16.jpg",
+   "preco": 3438.0,
+   "foto_grande": "fotos/grande/axios-16.jpg"
+  },
+  {
+   "codigo": "AXIOS 24",
+   "nome": "AXIOS 24",
+   "descricao": "Rack 24 entradas e 8 saídas auxiliares, saída USB 16C multipistas",
+   "marca": "DUONN",
+   "foto": "fotos/axios-24.jpg",
+   "preco": 3932.0,
+   "foto_grande": "fotos/grande/axios-24.jpg"
+  },
+  {
+   "codigo": "AXIOS 32",
+   "nome": "AXIOS 32",
+   "descricao": "32 entradas combos pré-amplificadas e 14 saídas auxiliares",
+   "marca": "DUONN",
+   "foto": "fotos/axios-32.jpg",
+   "preco": 6442.0,
+   "foto_grande": "fotos/grande/axios-32.jpg"
+  },
+  {
+   "codigo": "PRISMA",
+   "nome": "PRISMA",
+   "descricao": "Processador de áudio, 4 entradas e 8 saídas",
+   "marca": "DUONN",
+   "foto": "fotos/prisma.jpg",
+   "preco": 3005.0,
+   "foto_grande": "fotos/grande/prisma.jpg"
+  },
+  {
+   "codigo": "VIRTUS",
+   "nome": "VIRTUS",
+   "descricao": "Processador de áudio, 4 entradas e 8 saídas",
+   "marca": "DUONN",
+   "foto": "fotos/virtus.jpg",
+   "preco": 4354.0,
+   "foto_grande": "fotos/grande/virtus.jpg"
+  },
+  {
+   "codigo": "STRATUS 4.8",
+   "nome": "STRATUS 4.8",
+   "descricao": "Processador de áudio: xover com filtros I2R, LR, BS e BW; delay nas entradas e saídas; equalizadores paramétricos nas entradas e saídas; controle via software no PC USB; limiter por saídas; 4 entradas e 8 saídas",
+   "marca": "DUONN",
+   "foto": "fotos/stratus-4-8.jpg",
+   "preco": 1707.0,
+   "foto_grande": "fotos/grande/stratus-4-8.jpg"
+  },
+  {
+   "codigo": "INFINITY FFT",
+   "nome": "INFINITY FFT",
+   "descricao": "Processador de áudio: rede via IP; sound card USB com suporte ASIO; entrada para microfone de medição RTA; função de medição FFT e RTA no próprio software; Auto EQ e Auto FIR; seleção de nível máximo de entrada; xover nas entradas e saídas com filtros I2R, LR, BS e BW; Peak e RMS limiter",
+   "marca": "DUONN",
+   "foto": "fotos/infinity-fft.jpg",
+   "preco": 8651.0,
+   "foto_grande": "fotos/grande/infinity-fft.jpg"
+  }
+ ]
+}

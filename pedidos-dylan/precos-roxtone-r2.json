@@ -1,0 +1,627 @@
+{
+ "empresa": "roxtone",
+ "regiao": "R2",
+ "fonte": "Lista Roxtone Novembro 2026 - Regional 2",
+ "itens": [
+  {
+   "codigo": "SGJJ100L3",
+   "nome": "SGJJ100L3",
+   "descricao": "Cabo para instrumento P10 mono, 3 metros",
+   "marca": "ROXTONE",
+   "emb": 10,
+   "foto": "fotos/rox-sgjj100l3.jpg",
+   "foto_grande": "fotos/grande/rox-sgjj100l3.jpg",
+   "preco": 30.09
+  },
+  {
+   "codigo": "SGJJ100L5",
+   "nome": "SGJJ100L5",
+   "descricao": "Cabo para instrumento P10 mono, 5 metros",
+   "marca": "ROXTONE",
+   "emb": 10,
+   "foto": "fotos/rox-sgjj100l5.jpg",
+   "foto_grande": "fotos/grande/rox-sgjj100l5.jpg",
+   "preco": 37.93
+  },
+  {
+   "codigo": "SGJJ100L7",
+   "nome": "SGJJ100L7",
+   "descricao": "Cabo para instrumento P10 mono, 7 metros",
+   "marca": "ROXTONE",
+   "emb": 10,
+   "foto": "fotos/rox-sgjj100l7.jpg",
+   "foto_grande": "fotos/grande/rox-sgjj100l7.jpg",
+   "preco": 45.79
+  },
+  {
+   "codigo": "SMXX200L1",
+   "nome": "SMXX200L1",
+   "descricao": "Cabo de microfone XLR fêmea + XLR macho, 1 metro",
+   "marca": "ROXTONE",
+   "emb": 10,
+   "foto": "fotos/rox-smxx200l1.jpg",
+   "foto_grande": "fotos/grande/rox-smxx200l1.jpg",
+   "preco": 28.03
+  },
+  {
+   "codigo": "SMXX200L3",
+   "nome": "SMXX200L3",
+   "descricao": "Cabo de microfone XLR fêmea + XLR macho, 3 metros",
+   "marca": "ROXTONE",
+   "emb": 10,
+   "foto": "fotos/rox-smxx200l3.jpg",
+   "foto_grande": "fotos/grande/rox-smxx200l3.jpg",
+   "preco": 35.88
+  },
+  {
+   "codigo": "SMXX200L5",
+   "nome": "SMXX200L5",
+   "descricao": "Cabo de microfone XLR fêmea + XLR macho, 5 metros",
+   "marca": "ROXTONE",
+   "emb": 10,
+   "foto": "fotos/rox-smxx200l5.jpg",
+   "foto_grande": "fotos/grande/rox-smxx200l5.jpg",
+   "preco": 44.63
+  },
+  {
+   "codigo": "SMXX200L7",
+   "nome": "SMXX200L7",
+   "descricao": "Cabo de microfone XLR fêmea + XLR macho, 7 metros",
+   "marca": "ROXTONE",
+   "emb": 10,
+   "foto": "fotos/rox-smxx200l7.jpg",
+   "foto_grande": "fotos/grande/rox-smxx200l7.jpg",
+   "preco": 53.55
+  },
+  {
+   "codigo": "SMXX200L10",
+   "nome": "SMXX200L10",
+   "descricao": "Cabo de microfone XLR fêmea + XLR macho, 10 metros",
+   "marca": "ROXTONE",
+   "emb": 10,
+   "foto": "fotos/rox-smxx200l10.jpg",
+   "foto_grande": "fotos/grande/rox-smxx200l10.jpg",
+   "preco": 67.44
+  },
+  {
+   "codigo": "SMXJ210L3",
+   "nome": "SMXJ210L3",
+   "descricao": "Cabo de microfone XLR fêmea + P10 macho, 3 metros",
+   "marca": "ROXTONE",
+   "emb": 10,
+   "foto": "fotos/rox-smxj210l3.jpg",
+   "foto_grande": "fotos/grande/rox-smxj210l3.jpg",
+   "preco": 35.5
+  },
+  {
+   "codigo": "SMXJ210L5",
+   "nome": "SMXJ210L5",
+   "descricao": "Cabo de microfone XLR fêmea + P10 macho, 5 metros",
+   "marca": "ROXTONE",
+   "emb": 10,
+   "foto": "fotos/rox-smxj210l5.jpg",
+   "foto_grande": "fotos/grande/rox-smxj210l5.jpg",
+   "preco": 44.25
+  },
+  {
+   "codigo": "SMXJ210L7",
+   "nome": "SMXJ210L7",
+   "descricao": "Cabo de microfone XLR fêmea + P10 macho, 7 metros",
+   "marca": "ROXTONE",
+   "emb": 10,
+   "foto": "fotos/rox-smxj210l7.jpg",
+   "foto_grande": "fotos/grande/rox-smxj210l7.jpg",
+   "preco": 53.25
+  },
+  {
+   "codigo": "MGJJ510L5",
+   "nome": "MGJJ510L5",
+   "descricao": "Cabo para instrumentos P10/P10 mono (6,3 mm), 5 metros. Master Series",
+   "marca": "ROXTONE",
+   "emb": 3,
+   "foto": "fotos/rox-mgjj510l5.jpg",
+   "foto_grande": "fotos/grande/rox-mgjj510l5.jpg",
+   "preco": 56.17
+  },
+  {
+   "codigo": "MMXX600L5",
+   "nome": "MMXX600L5",
+   "descricao": "Cabo de microfone profissional Master Series, XLR fêmea 3 pinos x XLR macho 3 pinos, 5 metros",
+   "marca": "ROXTONE",
+   "emb": 3,
+   "foto": "fotos/rox-mmxx600l5.jpg",
+   "foto_grande": "fotos/grande/rox-mmxx600l5.jpg",
+   "preco": 68.64
+  },
+  {
+   "codigo": "PMXX200L5",
+   "nome": "PMXX200L5",
+   "descricao": "Cabo de microfone premium Pure Series, XLR fêmea 3 pinos x XLR macho 3 pinos, 5 metros",
+   "marca": "ROXTONE",
+   "emb": 3,
+   "foto": "fotos/rox-pmxx200l5.jpg",
+   "foto_grande": "fotos/grande/rox-pmxx200l5.jpg",
+   "preco": 136.45
+  },
+  {
+   "codigo": "FPJJ100L0001",
+   "nome": "FPJJ100L0001",
+   "descricao": "Cabo de interligação para pedais de alto desempenho, 10 cm, conectores P10 em L mono",
+   "marca": "ROXTONE",
+   "emb": 20,
+   "foto": "fotos/rox-fpjj100l0001.jpg",
+   "foto_grande": "fotos/grande/rox-fpjj100l0001.jpg",
+   "preco": 16.22
+  },
+  {
+   "codigo": "RAYC-130L1",
+   "nome": "RAYC-130L1",
+   "descricao": "Cabo 1 P2 estéreo + 2 P10, 1 metro",
+   "marca": "ROXTONE",
+   "emb": 10,
+   "foto": "fotos/rox-rayc-130l1.jpg",
+   "foto_grande": "fotos/grande/rox-rayc-130l1.jpg",
+   "preco": 19.92
+  },
+  {
+   "codigo": "RAYC-150 L1",
+   "nome": "RAYC-150 L1",
+   "descricao": "Cabo 1 P2 estéreo + 2 RCA, 1 metro",
+   "marca": "ROXTONE",
+   "emb": 10,
+   "foto": "fotos/rox-rayc-150-l1.jpg",
+   "foto_grande": "fotos/grande/rox-rayc-150-l1.jpg",
+   "preco": 17.74
+  },
+  {
+   "codigo": "RACC285L2",
+   "nome": "RACC285L2",
+   "descricao": "Cabo 1 P2 estéreo + 1 P10 estéreo, 1,5 metro",
+   "marca": "ROXTONE",
+   "emb": 10,
+   "foto": "fotos/rox-racc285l2.jpg",
+   "foto_grande": "fotos/grande/rox-racc285l2.jpg",
+   "preco": 18.89
+  },
+  {
+   "codigo": "RA3B-TC2JS",
+   "nome": "RA3B-TC2JS",
+   "descricao": "Cabo de áudio digital para analógico, entrada USB-C e duas saídas P10 balanceadas (6,3 mm TRS)",
+   "marca": "ROXTONE",
+   "emb": 1,
+   "foto": "fotos/rox-ra3b-tc2js.jpg",
+   "foto_grande": "fotos/grande/rox-ra3b-tc2js.jpg",
+   "preco": 294.35
+  },
+  {
+   "codigo": "RA3B-TC2XM",
+   "nome": "RA3B-TC2XM",
+   "descricao": "Cabo de áudio digital para analógico, entrada USB-C e duas saídas XLR macho balanceadas (3 pinos)",
+   "marca": "ROXTONE",
+   "emb": 1,
+   "foto": "fotos/rox-ra3b-tc2xm.jpg",
+   "foto_grande": "fotos/grande/rox-ra3b-tc2xm.jpg",
+   "preco": 275.65
+  },
+  {
+   "codigo": "RA3DT-TC2JS",
+   "nome": "RA3DT-TC2JS",
+   "descricao": "Cabo de áudio digital para analógico, entrada USB-C e duas saídas P10 balanceadas (6,3 mm TRS), com transformador de isolamento 1:1 (o phantom power da mesa não queima o celular)",
+   "marca": "ROXTONE",
+   "emb": 1,
+   "foto": "fotos/rox-ra3dt-tc2js.jpg",
+   "foto_grande": "fotos/grande/rox-ra3dt-tc2js.jpg",
+   "preco": 392.27
+  },
+  {
+   "codigo": "RA3DT-TC2XM",
+   "nome": "RA3DT-TC2XM",
+   "descricao": "Cabo de áudio digital para analógico, entrada USB-C e duas saídas XLR macho balanceadas (3 pinos), com transformador de isolamento 1:1 (o phantom power da mesa não queima o celular)",
+   "marca": "ROXTONE",
+   "emb": 1,
+   "foto": "fotos/rox-ra3dt-tc2xm.jpg",
+   "foto_grande": "fotos/grande/rox-ra3dt-tc2xm.jpg",
+   "preco": 373.58
+  },
+  {
+   "codigo": "XT02",
+   "nome": "XT02",
+   "descricao": "Testador de cabo XLR portátil compacto (XLR macho e fêmea de 3 pinos). Modo sniffer independente e módulo sender alimentado, com LEDs indicativos",
+   "marca": "ROXTONE",
+   "emb": 1,
+   "foto": "fotos/rox-xt02.jpg",
+   "foto_grande": "fotos/grande/rox-xt02.jpg",
+   "preco": 383.9
+  },
+  {
+   "codigo": "XP3FM",
+   "nome": "XP3FM",
+   "descricao": "Combo (1 XLR macho + 1 XLR fêmea)",
+   "marca": "ROXTONE",
+   "emb": 20,
+   "foto": "fotos/rox-xp3fm.jpg",
+   "foto_grande": "fotos/grande/rox-xp3fm.jpg",
+   "preco": 13.57
+  },
+  {
+   "codigo": "RX3MP-NT",
+   "nome": "RX3MP-NT",
+   "descricao": "XLR macho de linha",
+   "marca": "ROXTONE",
+   "emb": 20,
+   "foto": "fotos/rox-rx3mp-nt.jpg",
+   "foto_grande": "fotos/grande/rox-rx3mp-nt.jpg",
+   "preco": 6.88
+  },
+  {
+   "codigo": "RX3FP-NT",
+   "nome": "RX3FP-NT",
+   "descricao": "XLR fêmea de linha",
+   "marca": "ROXTONE",
+   "emb": 20,
+   "foto": "fotos/rox-rx3fp-nt.jpg",
+   "foto_grande": "fotos/grande/rox-rx3fp-nt.jpg",
+   "preco": 7.26
+  },
+  {
+   "codigo": "RX3MD-NT",
+   "nome": "RX3MD-NT",
+   "descricao": "XLR macho de painel",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-rx3md-nt.jpg",
+   "foto_grande": "fotos/grande/rox-rx3md-nt.jpg",
+   "preco": 8.17
+  },
+  {
+   "codigo": "RX3FD-NT",
+   "nome": "RX3FD-NT",
+   "descricao": "XLR fêmea de painel",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-rx3fd-nt.jpg",
+   "foto_grande": "fotos/grande/rox-rx3fd-nt.jpg",
+   "preco": 8.43
+  },
+  {
+   "codigo": "RJ2PP-NN",
+   "nome": "RJ2PP-NN",
+   "descricao": "Conector P10 mono com mola",
+   "marca": "ROXTONE",
+   "emb": 20,
+   "foto": "fotos/rox-rj2pp-nn.jpg",
+   "foto_grande": "fotos/grande/rox-rj2pp-nn.jpg",
+   "preco": 7.0
+  },
+  {
+   "codigo": "RJ3PP-NN",
+   "nome": "RJ3PP-NN",
+   "descricao": "Conector P10 estéreo com mola",
+   "marca": "ROXTONE",
+   "emb": 20,
+   "foto": "fotos/rox-rj3pp-nn.jpg",
+   "foto_grande": "fotos/grande/rox-rj3pp-nn.jpg",
+   "preco": 8.3
+  },
+  {
+   "codigo": "J2NN",
+   "nome": "J2NN",
+   "descricao": "Conector P10 sem mola",
+   "marca": "ROXTONE",
+   "emb": 20,
+   "foto": "fotos/rox-j2nn.jpg",
+   "foto_grande": "fotos/grande/rox-j2nn.jpg",
+   "preco": 10.22
+  },
+  {
+   "codigo": "RC6FS",
+   "nome": "RC6FS",
+   "descricao": "Combo XLR/P10",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-rc6fs.jpg",
+   "foto_grande": "fotos/grande/rox-rc6fs.jpg",
+   "preco": 18.14
+  },
+  {
+   "codigo": "LX3F",
+   "nome": "LX3F",
+   "descricao": "Conector XLR fêmea de linha de baixo perfil",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-lx3f.jpg",
+   "foto_grande": "fotos/grande/rox-lx3f.jpg",
+   "preco": 18.97
+  },
+  {
+   "codigo": "LX3M",
+   "nome": "LX3M",
+   "descricao": "Conector XLR macho de linha de baixo perfil",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-lx3m.jpg",
+   "foto_grande": "fotos/grande/rox-lx3m.jpg",
+   "preco": 18.97
+  },
+  {
+   "codigo": "RP031",
+   "nome": "RP031",
+   "descricao": "Speakon de linha Samurai",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-rp031.jpg",
+   "foto_grande": "fotos/grande/rox-rp031.jpg",
+   "preco": 10.22
+  },
+  {
+   "codigo": "RS4MD-T",
+   "nome": "RS4MD-T",
+   "descricao": "Speakon de painel quadrado com trava metálica",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-rs4md-t.jpg",
+   "foto_grande": "fotos/grande/rox-rs4md-t.jpg",
+   "preco": 5.59
+  },
+  {
+   "codigo": "RP-017",
+   "nome": "RP-017",
+   "descricao": "Speakon de painel com trava metálica",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-rp-017.jpg",
+   "foto_grande": "fotos/grande/rox-rp-017.jpg",
+   "preco": 5.21
+  },
+  {
+   "codigo": "RS4F-HD",
+   "nome": "RS4F-HD",
+   "descricao": "Speakon de linha série Premium, ponta revestida de metal",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-rs4f-hd.jpg",
+   "foto_grande": "fotos/grande/rox-rs4f-hd.jpg",
+   "preco": 26.31
+  },
+  {
+   "codigo": "RS4F-N",
+   "nome": "RS4F-N",
+   "descricao": "Speakon de linha série Premium",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-rs4f-n.jpg",
+   "foto_grande": "fotos/grande/rox-rs4f-n.jpg",
+   "preco": 18.59
+  },
+  {
+   "codigo": "RAC3FCI",
+   "nome": "RAC3FCI",
+   "descricao": "Conector Powercon de linha da série Powerlink",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-rac3fci.jpg",
+   "foto_grande": "fotos/grande/rox-rac3fci.jpg",
+   "preco": 24.51
+  },
+  {
+   "codigo": "RAC3MPI",
+   "nome": "RAC3MPI",
+   "descricao": "Conector Powercon de painel da série Powerlink",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-rac3mpi.jpg",
+   "foto_grande": "fotos/grande/rox-rac3mpi.jpg",
+   "preco": 15.58
+  },
+  {
+   "codigo": "RAC3FCO",
+   "nome": "RAC3FCO",
+   "descricao": "Conector Powercon de linha da série Powerlink, cinza",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-rac3fco.jpg",
+   "foto_grande": "fotos/grande/rox-rac3fco.jpg",
+   "preco": 25.52
+  },
+  {
+   "codigo": "RAC3MPO",
+   "nome": "RAC3MPO",
+   "descricao": "Conector Powercon de painel da série Powerlink",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-rac3mpo.jpg",
+   "foto_grande": "fotos/grande/rox-rac3mpo.jpg",
+   "preco": 15.58
+  },
+  {
+   "codigo": "RMJ3RPX-NN",
+   "nome": "RMJ3RPX-NN",
+   "descricao": "Conector P2 estéreo em L",
+   "marca": "ROXTONE",
+   "emb": 20,
+   "foto": "fotos/rox-rmj3rpx-nn.jpg",
+   "foto_grande": "fotos/grande/rox-rmj3rpx-nn.jpg",
+   "preco": 9.57
+  },
+  {
+   "codigo": "RMJ3PX-NN",
+   "nome": "RMJ3PX-NN",
+   "descricao": "Conector P2 estéreo",
+   "marca": "ROXTONE",
+   "emb": 20,
+   "foto": "fotos/rox-rmj3px-nn.jpg",
+   "foto_grande": "fotos/grande/rox-rmj3px-nn.jpg",
+   "preco": 13.49
+  },
+  {
+   "codigo": "RF2CS-NG",
+   "nome": "RF2CS-NG",
+   "descricao": "Conectores RCA metal (preço do par)",
+   "marca": "ROXTONE",
+   "emb": 15,
+   "foto": "fotos/rox-rf2cs-ng.jpg",
+   "foto_grande": "fotos/grande/rox-rf2cs-ng.jpg",
+   "preco": 29.43
+  },
+  {
+   "codigo": "RPAN220",
+   "nome": "RPAN220",
+   "descricao": "Adaptador de P10 estéreo para P2",
+   "marca": "ROXTONE",
+   "emb": 32,
+   "foto": "fotos/rox-rpan220.jpg",
+   "foto_grande": "fotos/grande/rox-rpan220.jpg",
+   "preco": 16.77
+  },
+  {
+   "codigo": "RPAN240",
+   "nome": "RPAN240",
+   "descricao": "Adaptador de P2 estéreo para P10",
+   "marca": "ROXTONE",
+   "emb": 20,
+   "foto": "fotos/rox-rpan240.jpg",
+   "foto_grande": "fotos/grande/rox-rpan240.jpg",
+   "preco": 13.76
+  },
+  {
+   "codigo": "RA3J3MJF",
+   "nome": "RA3J3MJF",
+   "descricao": "Adaptador metálico P2 / P10 de última geração",
+   "marca": "ROXTONE",
+   "emb": 20,
+   "foto": "fotos/rox-ra3j3mjf.jpg",
+   "foto_grande": "fotos/grande/rox-ra3j3mjf.jpg",
+   "preco": 16.91
+  },
+  {
+   "codigo": "RJ3FPP-NN",
+   "nome": "RJ3FPP-NN",
+   "descricao": "Jack de linha P10",
+   "marca": "ROXTONE",
+   "emb": 20,
+   "foto": "fotos/rox-rj3fpp-nn.jpg",
+   "foto_grande": "fotos/grande/rox-rj3fpp-nn.jpg",
+   "preco": 17.05
+  },
+  {
+   "codigo": "RMJ3FPP-65-NN",
+   "nome": "RMJ3FPP-65-NN",
+   "descricao": "Jack de linha P2",
+   "marca": "ROXTONE",
+   "emb": 20,
+   "foto": "fotos/rox-rmj3fpp-65-nn.jpg",
+   "foto_grande": "fotos/grande/rox-rmj3fpp-65-nn.jpg",
+   "preco": 11.44
+  },
+  {
+   "codigo": "RJ45C5E-PH",
+   "nome": "RJ45C5E-PH",
+   "descricao": "Conector RJ45 com capa protetora",
+   "marca": "ROXTONE",
+   "emb": 20,
+   "foto": "fotos/rox-rj45c5e-ph.jpg",
+   "foto_grande": "fotos/grande/rox-rj45c5e-ph.jpg",
+   "preco": 9.42
+  },
+  {
+   "codigo": "SFBN0800L10",
+   "nome": "SFBN0800L10",
+   "descricao": "Medusa montada com canais, 8 entradas, conectores Neutrik e conectores de linha Roxtone XLR Premium, cabo de 10 metros",
+   "marca": "ROXTONE",
+   "emb": 1,
+   "foto": "fotos/rox-sfbn0800l10.jpg",
+   "foto_grande": "fotos/grande/rox-sfbn0800l10.jpg",
+   "preco": 739.82
+  },
+  {
+   "codigo": "STBN1604",
+   "nome": "STBN1604",
+   "descricao": "Kit medusa 20 canais (sem cabos), conectores de painel Neutrik + conectores Roxtone XLR de linha série Premium",
+   "marca": "ROXTONE",
+   "emb": 1,
+   "foto": "fotos/rox-stbn1604.jpg",
+   "foto_grande": "fotos/grande/rox-stbn1604.jpg",
+   "preco": 1086.98
+  },
+  {
+   "codigo": "SFBN0800",
+   "nome": "SFBN0800",
+   "descricao": "Kit medusa 12 canais (sem cabos), conectores de painel Neutrik + conectores Roxtone XLR de linha série Premium",
+   "marca": "ROXTONE",
+   "emb": 1,
+   "foto": "fotos/rox-sfbn0800.jpg",
+   "foto_grande": "fotos/grande/rox-sfbn0800.jpg",
+   "preco": 515.08
+  },
+  {
+   "codigo": "FF-101S",
+   "nome": "FF-101S",
+   "descricao": "Tripé para caixa de som (marca Dstands)",
+   "marca": "ROXTONE",
+   "emb": 6,
+   "foto": "fotos/rox-ff-101s.jpg",
+   "foto_grande": "fotos/grande/rox-ff-101s.jpg",
+   "preco": 104.28
+  },
+  {
+   "codigo": "PMS100",
+   "nome": "PMS100",
+   "descricao": "Pedestal para microfone (marca Dstands)",
+   "marca": "ROXTONE",
+   "emb": 6,
+   "foto": "fotos/rox-pms100.jpg",
+   "foto_grande": "fotos/grande/rox-pms100.jpg",
+   "preco": 107.37
+  },
+  {
+   "codigo": "PMS110",
+   "nome": "PMS110",
+   "descricao": "Pedestal para microfone (marca Roxtone)",
+   "marca": "ROXTONE",
+   "emb": 6,
+   "foto": "fotos/rox-pms110.jpg",
+   "foto_grande": "fotos/grande/rox-pms110.jpg",
+   "preco": 235.04
+  },
+  {
+   "codigo": "PMS130",
+   "nome": "PMS130",
+   "descricao": "Pedestal para microfone com base fundida",
+   "marca": "ROXTONE",
+   "emb": 3,
+   "foto": "fotos/rox-pms130.jpg",
+   "foto_grande": "fotos/grande/rox-pms130.jpg",
+   "preco": 225.23
+  },
+  {
+   "codigo": "PA120",
+   "nome": "PA120",
+   "descricao": "Suporte para tablet (telas de 7\" a 13\")",
+   "marca": "ROXTONE",
+   "emb": 5,
+   "foto": "fotos/rox-pa120.jpg",
+   "foto_grande": "fotos/grande/rox-pa120.jpg",
+   "preco": 138.63
+  },
+  {
+   "codigo": "SMS100",
+   "nome": "SMS100",
+   "descricao": "Estante de partitura de orquestra profissional",
+   "marca": "ROXTONE",
+   "emb": 2,
+   "foto": "fotos/rox-sms100.jpg",
+   "foto_grande": "fotos/grande/rox-sms100.jpg",
+   "preco": 370.91
+  },
+  {
+   "codigo": "TMS100",
+   "nome": "TMS100",
+   "descricao": "Pedestal de microfone de mesa com base fundida",
+   "marca": "ROXTONE",
+   "emb": 3,
+   "foto": "fotos/rox-tms100.jpg",
+   "foto_grande": "fotos/grande/rox-tms100.jpg",
+   "preco": 148.39
+  }
+ ]
+}
