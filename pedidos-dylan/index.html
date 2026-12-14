@@ -477,7 +477,7 @@ function rotuloPasso(p,it){
 function infoLightbox(it){
   var c=null; try{c=cenarioMin(it)}catch(e){c=null}
   if(!c) return '';
-  var ri=regInfo(S.regiao),h='<div class="sub">'+esc(it.descricao||'')+' · '+esc(ri.nome)+'</div>';
+  var ri=regInfo(S.regiao),h=brindeTag(it)+'<div class="sub">'+esc(it.descricao||'')+' · '+esc(ri.nome)+'</div>';
   h+='<div class="pr"><div class="pb"><small>PREÇO DE TABELA</small><b>'+brl(c.tabela)+'</b><i>por unidade</i></div><div class="pb min"><small>PREÇO MÍNIMO</small><b>'+brl(c.minimo)+'</b><i>por unidade</i></div></div>';
   if(c.passos.length){
     h+='<h4>COMO CHEGAR AO PREÇO MÍNIMO</h4>'+c.passos.map(function(p){return '<div class="st"><em>\u2212'+p.pct+'%</em><span>'+esc(rotuloPasso(p,LB.it||it))+'</span><b>'+brl(p.preco)+'</b></div>'}).join('')+
@@ -498,13 +498,15 @@ function imagemItem(it){
     var W=1080,M=48,ri=regInfo(S.regiao),rows=cen.passos.length,rowH=76;
     var cv=document.createElement('canvas'),c=cv.getContext('2d');
     var photoH=Math.min(760,Math.round((W-2*M)*img.height/img.width)+40);
-    var y=0,yName=photoH+62,yDesc=yName+52;
+    var brd=Motor.brindeRegra(empCfg(S.empresa),it,new Date());
+    var y=0,yName=photoH+62,yDesc=yName+52+(brd?58:0);
     lbFont(c,28,'400');var dl=lbWrap(c,(it.descricao||'')+' \u00b7 '+ri.nome,W-2*M,3);
     var yPr=yDesc+dl.length*40+24,yLad=yPr+170+50,yRows=yLad+16,H=yRows+rows*rowH+(rows?70:20)+90;
     cv.width=W;cv.height=H;c.fillStyle='#fff';c.fillRect(0,0,W,H);
     var k=Math.min((W-2*M)/img.width,(photoH-40)/img.height),iw=img.width*k,ih=img.height*k;c.drawImage(img,(W-iw)/2,(photoH-ih)/2,iw,ih);
     c.strokeStyle='#eceef1';c.lineWidth=2;c.beginPath();c.moveTo(0,photoH);c.lineTo(W,photoH);c.stroke();
     c.fillStyle='#15171a';c.textBaseline='alphabetic';lbFit(c,nomeE(it),W-2*M,58,34,'800');c.fillText(nomeE(it),M,yName+14);
+    if(brd){var bt='COMPRE '+brd.compre+', LEVE '+brd.leve;lbFont(c,28,'800');var bwid=c.measureText(bt).width+40;c.fillStyle='#fff3cd';lbRR(c,M,yName+34,bwid,44,22);c.fill();c.fillStyle='#7a5200';c.fillText(bt,M+20,yName+65)}
     lbFont(c,28,'400');c.fillStyle='#6b7280';dl.forEach(function(l,i){c.fillText(l,M,yDesc+14+i*40)});
     var bw=(W-2*M-24)/2;
     c.fillStyle='#f1f2f4';lbRR(c,M,yPr,bw,170,22);c.fill();
