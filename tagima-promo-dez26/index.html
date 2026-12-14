@@ -61,6 +61,8 @@ section.cat h2{margin:26px 0 12px;font-size:20px;border-bottom:3px solid var(--r
 .qty button{width:40px;height:40px;border-radius:8px;border:1.5px solid var(--ink);background:#fff;font-size:20px;font-weight:700;line-height:1}
 .qty button.plus{background:var(--ink);color:#fff}
 .qty input{flex:1;min-width:0;height:40px;text-align:center;border:1.5px solid var(--line);border-radius:8px;font-size:16px;font-weight:700}
+.esg-tag{color:#d71920;font-weight:900;font-size:20px;letter-spacing:.5px;text-transform:uppercase;line-height:1.1;padding:6px 0}
+.card.esg{opacity:.97}.card.esg .ph img{filter:grayscale(1);opacity:.45}.card.esg .badge{display:none}.card.esg .qty{display:none}.card.esg .pr{display:none}
 .line-total{font-size:12px;color:var(--ok);font-weight:600;min-height:16px}
 footer.note{max-width:1200px;margin:30px auto 90px;padding:0 14px;font-size:12px;color:var(--mut)}
 /* ===== telas sobrepostas ===== */
@@ -161,6 +163,7 @@ label em{color:var(--red);font-style:normal}
 
 <script src="jspdf.umd.min.js"></script>
 <script src="data.js"></script>
+<script src="estoque.js"></script>
 <script>
 /* ===== CONFIGURAÇÃO ===== */
 const CFG={ whats:'5531973103338', marca:'TAGIMA', titulo:'PEDIDO PROMOÇÃO', rep:'BELLA REP', storeKey:'bellarep_tagima_promo_dez26' };
@@ -168,10 +171,11 @@ const CFG={ whats:'5531973103338', marca:'TAGIMA', titulo:'PEDIDO PROMOÇÃO', r
 const $=s=>document.querySelector(s);
 const brl=n=>'R$ '+n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
 const ORDER=['Guitarras','Baixos','Violões','Semi-acústicas','Ukulele','Bateria','Caixas','Acessórios'];
+const ESG=new Set((window.ESGOTADOS||[]).map(String));
 const cart={}; // cod -> qtd
 try{Object.assign(cart,JSON.parse(localStorage.getItem(CFG.storeKey)||'{}'))}catch(e){}
 const byCod={}; ITEMS.forEach(i=>byCod[i.c]=i);
-Object.keys(cart).forEach(k=>{if(!byCod[k]||!(cart[k]>0))delete cart[k]});
+Object.keys(cart).forEach(k=>{if(!byCod[k]||!(cart[k]>0)||ESG.has(String(k)))delete cart[k]});
 const save=()=>{try{localStorage.setItem(CFG.storeKey,JSON.stringify(cart))}catch(e){}};
 
 /* ===== render ===== */
@@ -179,10 +183,11 @@ const cats=ORDER.filter(c=>ITEMS.some(i=>i.g===c));
 $('#cats').innerHTML=cats.map(c=>`<button data-c="${c}">${c}<i>${ITEMS.filter(i=>i.g===c).length}</i></button>`).join('');
 const norm=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]+/gi,' ').replace(/\s+/g,' ').toLowerCase().trim();
 const cardHtml=i=>`
- <article class="card" data-c="${i.c}" data-s="${norm(i.c+' '+i.n+' '+i.s+' '+i.g)}">
+ <article class="card${ESG.has(String(i.c))?' esg':''}" data-c="${i.c}" data-s="${norm(i.c+' '+i.n+' '+i.s+' '+i.g)}">
   <span class="badge">-${String(i.d).replace('.',',')}%</span>
   <div class="ph" data-img="img/${i.c}.jpg"><img loading="lazy" width="900" height="900" src="img/${i.c}.jpg" alt="${i.n.replace(/"/g,'')}"></div>
   <div class="info"><span class="cod">Cód. ${i.c}</span><div class="nm">${i.n}</div>
+   ${ESG.has(String(i.c))?'<div class="esg-tag">ESGOTADO!!!</div>':''}
    <div class="pr"><s>${brl(i.t)}</s><b>${brl(i.p)}</b></div>
    <div class="qty"><button data-a="-" aria-label="Menos">−</button><input type="number" min="0" inputmode="numeric" value="0" aria-label="Quantidade"><button class="plus" data-a="+" aria-label="Mais">+</button></div>
    <div class="line-total"></div></div></article>`;
@@ -191,7 +196,7 @@ $('#list').innerHTML=cats.map(c=>{
  const body=subs.map(sg=>`<div class="sg">${subs.length>1&&sg?`<h4>${sg}</h4>`:''}<div class="grid">${its.filter(i=>i.s===sg).map(cardHtml).join('')}</div></div>`).join('');
  return `<section class="cat" id="cat-${c}" data-c="${c}"><h2>${c}</h2>${body}</section>`}).join('');
 
-function setQ(c,q){q=Math.max(0,Math.min(9999,parseInt(q)||0)); if(q)cart[c]=q; else delete cart[c]; save(); paint(c); totals()}
+function setQ(c,q){if(ESG.has(String(c)))q=0;q=Math.max(0,Math.min(9999,parseInt(q)||0)); if(q)cart[c]=q; else delete cart[c]; save(); paint(c); totals()}
 function paint(c){const el=document.querySelector(`.card[data-c="${c}"]`); if(!el)return; const q=cart[c]||0; el.querySelector('input').value=q; el.classList.toggle('has',q>0); el.querySelector('.line-total').textContent=q?`${q} × ${brl(byCod[c].p)} = ${brl(q*byCod[c].p)}`:''}
 function totals(){let it=0,pc=0,v=0;for(const c in cart){it++;pc+=cart[c];v+=cart[c]*byCod[c].p} $('#sItens').textContent=it;$('#sPecas').textContent=pc;$('#sValor').textContent=brl(v);$('#btnFinal').disabled=!it;return{it,pc,v}}
 ITEMS.forEach(i=>paint(i.c)); totals();
