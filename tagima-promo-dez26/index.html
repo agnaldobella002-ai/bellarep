@@ -63,6 +63,9 @@ section.cat h2{margin:26px 0 12px;font-size:20px;border-bottom:3px solid var(--r
 .qty input{flex:1;min-width:0;height:40px;text-align:center;border:1.5px solid var(--line);border-radius:8px;font-size:16px;font-weight:700}
 .esg-tag{color:#d71920;font-weight:900;font-size:20px;letter-spacing:.5px;text-transform:uppercase;line-height:1.1;padding:6px 0}
 .card.esg{opacity:.97}.card.esg .ph img{filter:grayscale(1);opacity:.45}.card.esg .badge{display:none}.card.esg .qty{display:none}.card.esg .pr{display:none}
+.card.dest{border:2px solid #e0a100;box-shadow:0 0 0 3px rgba(224,161,0,.25)}
+.star{position:absolute;top:8px;right:8px;z-index:2;background:#e0a100;color:#1c1c1e;font-weight:800;font-size:11px;padding:3px 8px;border-radius:6px;letter-spacing:.3px}
+section.cat#cat-Destaques h2{border-bottom-color:#e0a100}
 .line-total{font-size:12px;color:var(--ok);font-weight:600;min-height:16px}
 footer.note{max-width:1200px;margin:30px auto 90px;padding:0 14px;font-size:12px;color:var(--mut)}
 /* ===== telas sobrepostas ===== */
@@ -171,6 +174,7 @@ const CFG={ whats:'5531973103338', marca:'TAGIMA', titulo:'PEDIDO PROMOÇÃO', r
 const $=s=>document.querySelector(s);
 const brl=n=>'R$ '+n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
 const ORDER=['Guitarras','Baixos','Violões','Semi-acústicas','Ukulele','Bateria','Caixas','Acessórios'];
+const DEST=['5760','6574']; // itens em destaque (aparecem primeiro)
 const ESG=new Set((window.ESGOTADOS||[]).map(String));
 const cart={}; // cod -> qtd
 try{Object.assign(cart,JSON.parse(localStorage.getItem(CFG.storeKey)||'{}'))}catch(e){}
@@ -179,12 +183,14 @@ Object.keys(cart).forEach(k=>{if(!byCod[k]||!(cart[k]>0)||ESG.has(String(k)))del
 const save=()=>{try{localStorage.setItem(CFG.storeKey,JSON.stringify(cart))}catch(e){}};
 
 /* ===== render ===== */
-const cats=ORDER.filter(c=>ITEMS.some(i=>i.g===c));
-$('#cats').innerHTML=cats.map(c=>`<button data-c="${c}">${c}<i>${ITEMS.filter(i=>i.g===c).length}</i></button>`).join('');
+const isD=i=>DEST.includes(String(i.c));
+const cats=['Destaques'].concat(ORDER).filter(c=>c==='Destaques'?ITEMS.some(isD):ITEMS.some(i=>i.g===c&&!isD(i)));
+const inCat=c=>c==='Destaques'?DEST.map(d=>ITEMS.find(i=>String(i.c)===d)).filter(Boolean):ITEMS.filter(i=>i.g===c&&!isD(i));
+$('#cats').innerHTML=cats.map(c=>`<button data-c="${c}">${c}<i>${inCat(c).length}</i></button>`).join('');
 const norm=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]+/gi,' ').replace(/\s+/g,' ').toLowerCase().trim();
 const cardHtml=i=>`
- <article class="card${ESG.has(String(i.c))?' esg':''}" data-c="${i.c}" data-s="${norm(i.c+' '+i.n+' '+i.s+' '+i.g)}">
-  <span class="badge">-${String(i.d).replace('.',',')}%</span>
+ <article class="card${ESG.has(String(i.c))?' esg':''}${isD(i)?' dest':''}" data-c="${i.c}" data-s="${norm(i.c+' '+i.n+' '+i.s+' '+i.g)}">
+  ${isD(i)?'<span class="star">★ DESTAQUE</span>':''}<span class="badge">-${String(i.d).replace('.',',')}%</span>
   <div class="ph" data-img="img/${i.c}.jpg"><img loading="lazy" width="900" height="900" src="img/${i.c}.jpg" alt="${i.n.replace(/"/g,'')}"></div>
   <div class="info"><span class="cod">Cód. ${i.c}</span><div class="nm">${i.n}</div>
    ${ESG.has(String(i.c))?'<div class="esg-tag">ESGOTADO!!!</div>':''}
@@ -192,7 +198,7 @@ const cardHtml=i=>`
    <div class="qty"><button data-a="-" aria-label="Menos">−</button><input type="number" min="0" inputmode="numeric" value="0" aria-label="Quantidade"><button class="plus" data-a="+" aria-label="Mais">+</button></div>
    <div class="line-total"></div></div></article>`;
 $('#list').innerHTML=cats.map(c=>{
- const its=ITEMS.filter(i=>i.g===c), subs=[...new Set(its.map(i=>i.s))];
+ const its=inCat(c), subs=[...new Set(its.map(i=>i.s))];
  const body=subs.map(sg=>`<div class="sg">${subs.length>1&&sg?`<h4>${sg}</h4>`:''}<div class="grid">${its.filter(i=>i.s===sg).map(cardHtml).join('')}</div></div>`).join('');
  return `<section class="cat" id="cat-${c}" data-c="${c}"><h2>${c}</h2>${body}</section>`}).join('');
 
