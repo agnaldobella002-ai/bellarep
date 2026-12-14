@@ -43,3 +43,8 @@ E-MAIL AUTOMATICO DO PEDIDO (opcional)
 - Desligado ate preencher config.email_endpoint (e email_token) no politicas.json.
 - O e-mail (com o PDF anexo) sai quando o cliente clica em "Baixar PDF" ou "Enviar pelo WhatsApp" (assim as observacoes ja estao no PDF). Nao reenvia o mesmo pedido, a menos que as observacoes mudem.
 - Os destinatarios ficam no Google Apps Script (apps-script-email.gs, enviado a parte), nao no site.
+
+ESTOQUE (estoque.json)
+- Gerado da planilha "Disponivel para venda", somando os estoques TAC e VINISLOG de cada produto (negativo conta como zero).
+- Regra na tela: 0 = "Em falta" (nao deixa adicionar); 1 a 9 = "Apenas N pecas"; 10 ou mais = "Disponivel". Produto sem correspondencia na planilha nao mostra nada e pode ser pedido.
+- Para atualizar: enviar a nova planilha (o estoque.json e refeito e publicado).

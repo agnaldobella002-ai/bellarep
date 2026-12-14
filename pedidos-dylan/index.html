@@ -79,6 +79,9 @@ input:focus{outline:none;border-color:var(--brand)}
 .prod.sel{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand) inset}
 .prod .foto{width:92px;height:92px;background:#fff;border-radius:10px;object-fit:contain;border:1px solid #f0f1f3}
 .prod h3{margin:0;font-size:1.05rem}
+.estq{font-size:.72rem;margin:3px 0 0;font-weight:500}
+.estq.ok{color:#1a7f37}.estq.pouco{color:#b45309;font-weight:700}.estq.falta{color:#c62828;font-weight:700}
+.prod.esgot .foto{opacity:.55}.prod.esgot .step button,.prod.esgot .step input{opacity:.4;cursor:not-allowed}
 .brinde-tag{display:inline-block;margin:4px 0 0;padding:2px 8px;border-radius:99px;background:#fff3cd;color:#7a5200;font-size:.75rem;font-weight:700}
 .brinde-info{color:#7a5200;font-weight:700}
 .prod h3 small.emb{font-size:.7rem;font-weight:400}
@@ -281,7 +284,7 @@ var brl=Motor.brl;
 var minus=function(p){return '−'+p+'%'};
 var norm=function(s){return String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()};
 
-var S={tela:'abertura',regiao:null,empresa:null,pol:null,polErro:null,precos:{},pedidos:{},final:null};
+var S={estoque:null,tela:'abertura',regiao:null,empresa:null,pol:null,polErro:null,precos:{},pedidos:{},final:null};
 
 /* ---------- carga ---------- */
 function getJSON(url){
@@ -290,7 +293,10 @@ function getJSON(url){
     return r.json();
   });
 }
-function carregarPoliticas(){
+function carregarEstoque(){getJSON('estoque.json').then(function(e){if(e&&e.itens)S.estoque=e;if(S.empresa)renderPedido()}).catch(function(){S.estoque=null})}
+function estq(cod){var e=S.estoque;return(e&&e.itens&&typeof e.itens[cod]==='number')?e.itens[cod]:null}
+function estqTxt(cod){var n=estq(cod);if(n===null)return '';if(n<=0)return '<div class="estq falta">Em falta</div>';if(n<10)return '<div class="estq pouco">Apenas '+n+(n===1?' peça':' peças')+'</div>';return '<div class="estq ok">Disponível</div>'}
+function carregarPoliticas(){carregarEstoque();
   if(location.protocol==='file:'){S.polErro='Esta página precisa ser aberta pelo endereço publicado (GitHub Pages), não direto do arquivo.';return render();}
   getJSON('politicas.json').then(function(p){
     if(!p||!Array.isArray(p.empresas)) throw new Error('estrutura inválida');
@@ -371,12 +377,12 @@ function nomeE(i){return i.nome+(i.emb>0?' (Emb.'+i.emb+')':'')}
 function brindeTag(i){var b=Motor.brindeRegra(empCfg(S.empresa),i,new Date());return b?'<div class="brinde-tag">\uD83C\uDF81 Compre '+b.compre+', leve '+b.leve+'</div>':''}
 function cardHTML(i){
   var q=ped().cart[i.codigo]||0;
-  return '<article class="prod'+(q>0?' sel':'')+'" data-cod="'+esc(i.codigo)+'">'+
+  return '<article class="prod'+(q>0?' sel':'')+(estq(i.codigo)===0?' esgot':'')+'" data-cod="'+esc(i.codigo)+'">'+
    '<img class="foto" src="'+esc(i.foto||'')+'" alt="'+esc(i.nome)+'" title="Toque para ampliar" loading="lazy" onerror="this.style.visibility=\'hidden\'">'+
    '<div><h3>'+esc(i.nome)+(i.emb>0?' <small class="emb">(Emb.'+i.emb+')</small>':'')+'</h3><div class="cod">Cód. '+esc(i.codigo)+'</div>'+
-   '<div class="desc" data-tg>'+esc(i.descricao)+'</div>'+brindeTag(i)+
+   '<div class="desc" data-tg>'+esc(i.descricao)+'</div>'+estqTxt(i.codigo)+brindeTag(i)+
    '<div class="linha"><div><div class="preco">'+brl(i.preco)+' <small class="vu">(valor unitário)</small></div><div class="final" data-final></div></div>'+
-   '<div class="step"><button data-m="-1" aria-label="Diminuir">−</button><input type="text" inputmode="numeric" pattern="[0-9]*" value="'+q+'" aria-label="Quantidade"><button data-m="1" aria-label="Aumentar">+</button></div></div></div></article>';
+   '<div class="step"><button data-m="-1" aria-label="Diminuir"'+(estq(i.codigo)===0?' disabled':'')+'>−</button><input type="text" inputmode="numeric" pattern="[0-9]*" value="'+q+'" aria-label="Quantidade"'+(estq(i.codigo)===0?' disabled':'')+'><button data-m="1" aria-label="Aumentar"'+(estq(i.codigo)===0?' disabled':'')+'>+</button></div></div></div></article>';
 }
 function renderLista(){
   var t=norm($('#busca').value).trim();
@@ -414,7 +420,7 @@ function renderCarrinho(){
   atualizarFinais();
 }
 function setQtd(cod,q){
-  q=Math.max(0,Math.min(9999,q|0)); var c=ped().cart;
+  q=Math.max(0,Math.min(9999,q|0)); if(estq(cod)===0) q=0; var c=ped().cart;
   if(q>0) c[cod]=q; else delete c[cod];
   renderCarrinho();
 }
