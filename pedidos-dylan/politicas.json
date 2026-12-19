@@ -126,7 +126,7 @@
      "ativa": true,
      "validade": {
       "inicio": null,
-      "fim": "2026-12-18"
+      "fim": "2026-12-22"
      },
      "substitui_politica": true,
      "regras": [
@@ -249,7 +249,7 @@
      "ativa": true,
      "validade": {
       "inicio": null,
-      "fim": "2026-12-18"
+      "fim": "2026-12-22"
      },
      "substitui_politica": true,
      "regras": [

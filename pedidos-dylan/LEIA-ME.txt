@@ -34,8 +34,8 @@ ROXTONE (ativa)
 - Para mudar a embalagem de um produto, edite o campo "emb" nos dois arquivos de preco e no nome ("nome").
 
 PROMOCOES (politicas.json, campo "promocoes" da empresa)
-- Promocao com "substitui_politica": true troca as regras normais pelas regras da promocao enquanto estiver vigente. Validade "fim": "2026-12-18" vale ate 23:59:59 de 18/12 (Brasilia); em 19/12 volta sozinha a politica normal (nao precisa mexer em nada).
-- Duonn e Celebrate (ate 18/12): -10% / -12% / -20% em qualquer quantidade e qualquer numero de produtos (+ -14% na Regiao 2).
+- Promocao com "substitui_politica": true troca as regras normais pelas regras da promocao enquanto estiver vigente. Validade "fim": "2026-12-22" vale ate 23:59:59 de 22/12 (Brasilia); em 19/12 volta sozinha a politica normal (nao precisa mexer em nada).
+- Duonn e Celebrate (ate 22/12): -10% / -12% / -20% em qualquer quantidade e qualquer numero de produtos (+ -14% na Regiao 2).
 - Brindes: "brindes": [{"codigos":[...],"compre":3,"leve":4}] (sem "codigos" = todos). Repete a cada bloco (Duonn AXIOS 24/32 e ATRIUM 20/32: paga 6 -> leva 8; Celebrate: compre 5 leve 6). O brinde nao entra no valor, aparece no pedido e no PDF.
 - Para encerrar antes: "ativa": false na promocao.
 
